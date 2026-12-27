@@ -1956,6 +1956,10 @@
     "sha256": "3394c53b42e37fa8d15d08161c0150fd78d04de1184288b28866c1e46f9e5fb6"
   },
   {
+    "file": "fdroid-health.json.gz",
+    "sha256": "da8ed7d14ea29b58b63819dbcdf6d2ab5db7317627561675239898a49bb98513"
+  },
+  {
     "file": "ietf-rfc-engineering.json.gz",
     "sha256": "9f21eabf2b226f3b63f858e68113b77c4cb2020045e84d2a7b14592d635af054"
   },
