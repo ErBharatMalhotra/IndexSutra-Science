@@ -712,6 +712,10 @@
     "sha256": "49e204f20f6e5fafb3c605b8104bbe796f875fc2de185a5c1f9ed8b03dad64c7"
   },
   {
+    "file": "unesco-heritage-environment.json.gz",
+    "sha256": "c84d213a15a8f66c4ccb2fd5f9efe609516136bae453a58eca6f025ebad4c9d1"
+  },
+  {
     "file": "uniprot-0.json.gz",
     "sha256": "502d148c70b812e651b291e712acd34b9c663192f678519818bfce54b243f187"
   },
