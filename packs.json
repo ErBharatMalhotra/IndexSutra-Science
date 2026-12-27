@@ -1,0 +1,794 @@
+[
+  {
+    "file": "brew-engineering.json.gz",
+    "sha256": "baaeb1d39731b8a56a2043fa476cf839daaa1f75c5da20dcba6cb2ec13afee46"
+  },
+  {
+    "file": "brew-health.json.gz",
+    "sha256": "b933ac9eac2be1215d79fde9532a2884b9c1d474dc7c3b72100e68f408127c47"
+  },
+  {
+    "file": "brew-science.json.gz",
+    "sha256": "f1b516f76e9c09f4c3e558dbd5724216c79e9398e2d5c82f80faa82c9f3dca18"
+  },
+  {
+    "file": "canada-agriculture.json.gz",
+    "sha256": "02db78df8ff0b409473382f6addeb0f4994bfeda1e5a58beadc4a092f574dec5"
+  },
+  {
+    "file": "canada-biology.json.gz",
+    "sha256": "2420b47892970a4a93277600b63e458354c7b969afd9ea4e23a2e56940f89588"
+  },
+  {
+    "file": "canada-energy.json.gz",
+    "sha256": "27d1c20216a5a25de13900a49f872722b145951ffcccba50514e23d6ce50f8b8"
+  },
+  {
+    "file": "canada-engineering.json.gz",
+    "sha256": "c3c2d57f26ca64ab6c15d37cf75553aacd1d0264e63b131be8775a51941f54ed"
+  },
+  {
+    "file": "canada-environment.json.gz",
+    "sha256": "d96312c4503a154b99a2767c126099b2f1d9daed0745dc8f5cc17af05286923e"
+  },
+  {
+    "file": "canada-food.json.gz",
+    "sha256": "e313360d23fb91f88c252f8e0e302a2759c1251b9868d22b77316d69bc093023"
+  },
+  {
+    "file": "canada-geology.json.gz",
+    "sha256": "b7b95d474913e4ca2d71d31c8ae6296ac052a07bba6d44d9333317740f85632d"
+  },
+  {
+    "file": "canada-health.json.gz",
+    "sha256": "2d3c81a53e44f48525e53a219e11f1118468b5482e1f320d3f4687c492cd586c"
+  },
+  {
+    "file": "canada-science.json.gz",
+    "sha256": "c0bd0855a7840f377fe5931df6e96f6e313aad95e26caa5002132687c6bd6b63"
+  },
+  {
+    "file": "ctgov-000.json.gz",
+    "sha256": "120b67e7a6bcabd6847812af182da1c566013c1f9c8e86dba2e45a4aa62f3733"
+  },
+  {
+    "file": "ctgov-001.json.gz",
+    "sha256": "17596a6d8a6df77fe43b4cccecd097547dc14d811048379cf19ba2daf7aef5e7"
+  },
+  {
+    "file": "ctgov-002.json.gz",
+    "sha256": "bd43e114b3b0412500aa0aeafe807ac66ad186a6f42d210173602318d2ae6b0f"
+  },
+  {
+    "file": "ctgov-003.json.gz",
+    "sha256": "1816dd96c59ade5aed9703f0b2a998ee96fa632bc0359ff2d464c8f0b44775a3"
+  },
+  {
+    "file": "ctgov-004.json.gz",
+    "sha256": "6d7d186fd9ce8d171f9a1302f998b03a2cec3e152832d2cc64d702f1c0154f09"
+  },
+  {
+    "file": "ctgov-005.json.gz",
+    "sha256": "f1a94a68f2aec486f85368ba35433057256e52e67e0540168906827ab4e42a12"
+  },
+  {
+    "file": "ctgov-006.json.gz",
+    "sha256": "33671ca6ac30d54771145944f0bfa3a5306a9de864ee7ddb3f256df57a74ade7"
+  },
+  {
+    "file": "ctgov-007.json.gz",
+    "sha256": "efc848459d1044879a72cc42ecdcbf7a181978c11ab410b828c0845bfca24bb7"
+  },
+  {
+    "file": "ctgov-008.json.gz",
+    "sha256": "9b50338855809a9466da2edb3276de486fe94f21e8a8bcaa7c2d5a936f06e939"
+  },
+  {
+    "file": "ctgov-009.json.gz",
+    "sha256": "1d84205e48ddc60d3a6d753100fb26d309bf27629d5236b33570a7a3160fc27a"
+  },
+  {
+    "file": "ctgov-010.json.gz",
+    "sha256": "9bbce55a6129d79300a888bdd76ef521fba5629ba52995b2c817236552c0f94f"
+  },
+  {
+    "file": "ctgov-011.json.gz",
+    "sha256": "ea6417435869005287df32f288977b45f2b2de726121145c8c682532935ad0e1"
+  },
+  {
+    "file": "ctgov-012.json.gz",
+    "sha256": "fe4ed0f6d5e7892b88d56725e859f476dea579b4c096d23835699a849ea3e237"
+  },
+  {
+    "file": "ctgov-013.json.gz",
+    "sha256": "8de857da88a2d6e394d24ed3b542658ac60ec855361d776a106e9783c520dc3a"
+  },
+  {
+    "file": "ctgov-014.json.gz",
+    "sha256": "3692d5033aedb59017520cc066836c4627a7bf15b81955259cd2b68aec12d279"
+  },
+  {
+    "file": "ctgov-015.json.gz",
+    "sha256": "5959d7a0ded231ef053c07efd20acc39e59f25b6102f0352a07d4a1ceed53caf"
+  },
+  {
+    "file": "ctgov-016.json.gz",
+    "sha256": "596fe1d7a6ae60cd5664d936d4bad499c870c1a6d57051de8c49bdff825ae75f"
+  },
+  {
+    "file": "ctgov-017.json.gz",
+    "sha256": "b2b779222b4a4d73a22244233b987b14f3a60357385e01e6643584f268f42346"
+  },
+  {
+    "file": "ctgov-018.json.gz",
+    "sha256": "7841d98571ab4ebf6299538e72731296a5d7bca115ab5aa3ad05f81cbab99d38"
+  },
+  {
+    "file": "ctgov-019.json.gz",
+    "sha256": "2973a57d19288ff6ea9617b48b5fcda636c745a45657b170be6a57313e8d1b43"
+  },
+  {
+    "file": "ctgov-020.json.gz",
+    "sha256": "62014c2eaf5004d1ba17f2df75241ff4edcf584e4f6445596707fd7e58c53c27"
+  },
+  {
+    "file": "ctgov-021.json.gz",
+    "sha256": "f28631b50e864d316453462d6c63b98a0954e55aef17fecd828fb5759ca54bd0"
+  },
+  {
+    "file": "ctgov-022.json.gz",
+    "sha256": "dfff0aa143f363aa2c14b0af54324ab70e9a5f7b67654a0c10d5397e993ca024"
+  },
+  {
+    "file": "ctgov-023.json.gz",
+    "sha256": "7b85af893dcb7094b706f681808c29015639697a89aeadff69e65437931baa16"
+  },
+  {
+    "file": "ctgov-024.json.gz",
+    "sha256": "9a3f0747b907d28df6c5f6ee6f3db54d5e6d0857cc00058ec33b309fdf027484"
+  },
+  {
+    "file": "ctgov-025.json.gz",
+    "sha256": "63bd1482d07069a287695d63c4801d9a683a3356934f50b703b4fee5eed2285b"
+  },
+  {
+    "file": "ctgov-026.json.gz",
+    "sha256": "08fcf47b52d0c413fd95794660346ccb6f34b88363f7881f5d8b6aeced85fba0"
+  },
+  {
+    "file": "ctgov-027.json.gz",
+    "sha256": "540d604a543176d2bb6e50937923106f76fc880eda906e5e2875d14747cc60da"
+  },
+  {
+    "file": "ctgov-028.json.gz",
+    "sha256": "5f84e72b7f414b77011b0c3014695e82ff4f870619695f4759eabb2685eef10c"
+  },
+  {
+    "file": "ctgov-029.json.gz",
+    "sha256": "977d80f2e9175c22c412840543f468a416e01e19b107402067bfbced5e66e634"
+  },
+  {
+    "file": "ctgov-030.json.gz",
+    "sha256": "20c2685b418f81dcb5d900a9e792650a8d7259abfdbbb66f675fd059c3848830"
+  },
+  {
+    "file": "ctgov-031.json.gz",
+    "sha256": "62082ecf33816bbf8dd5a9c3f5656f21d15568f41458cf991f56bd186ccfc66f"
+  },
+  {
+    "file": "ctgov-032.json.gz",
+    "sha256": "ce6bb50e809d8a0910c78d5af088fc9a5ed692aec353a2ae9108de803c9fd38a"
+  },
+  {
+    "file": "ctgov-033.json.gz",
+    "sha256": "eb555cf346bfd8a4733167c751a2c11a921aa84ada1b3fd324b5c028ae71464c"
+  },
+  {
+    "file": "ctgov-034.json.gz",
+    "sha256": "767adcd373c192e241e6e42dc16a9d2c3b1fc5bb0efbc37d06396754c2de0082"
+  },
+  {
+    "file": "ctgov-035.json.gz",
+    "sha256": "daa978cb19fe25866a777f00cf3c027ccc1221d17a3d2081ef2c046b79c419e3"
+  },
+  {
+    "file": "ctgov-036.json.gz",
+    "sha256": "2c27fee2e52f3e3fdfe4e72615998ceffc7eb5c27261deaa2b064b712575a4fd"
+  },
+  {
+    "file": "ctgov-037.json.gz",
+    "sha256": "004041c4b393dce10e74738fcea3a666caebb5e996c63aa1deb1bc92473646a4"
+  },
+  {
+    "file": "ctgov-038.json.gz",
+    "sha256": "4ba230e3663383c04a4893fd8b8e7a077dd5a2235e93bc4de4df3a693b7746d5"
+  },
+  {
+    "file": "ctgov-039.json.gz",
+    "sha256": "62534b6e1d1ee7a67a958e7bc4d63e0812249487aad461617363cc447127a106"
+  },
+  {
+    "file": "ctgov-040.json.gz",
+    "sha256": "3364dcb28025f7401031a1fd550ca5924cc280cbbd4c05b201c6f1fb0d327f25"
+  },
+  {
+    "file": "ctgov-041.json.gz",
+    "sha256": "771ba69f8e2b3454c38eeb7bbcbb3287001bab96540d7c62ceb37db49b1f6ac1"
+  },
+  {
+    "file": "ctgov-042.json.gz",
+    "sha256": "1431b75153fab5ac628aae3ef2b10177cfa676073d799397314a8ed35116b4b7"
+  },
+  {
+    "file": "ctgov-043.json.gz",
+    "sha256": "8bee4770d4db150d26755603b1e4d0a3b416630eda720c121f27c9d0c24ec7a4"
+  },
+  {
+    "file": "ctgov-044.json.gz",
+    "sha256": "0232f40d0e7eaa089278d5b01d01f618fac744e72fe5d1d2a20997bcd1920bd3"
+  },
+  {
+    "file": "ctgov-045.json.gz",
+    "sha256": "1ce81fb6b518e9f3faf5dd4196c895cca419198fa386efac8b94517f62d2b377"
+  },
+  {
+    "file": "ctgov-046.json.gz",
+    "sha256": "45ac3968966ac7afc79047af52ec13893e86a782586475c8382e108aa7829a71"
+  },
+  {
+    "file": "ctgov-047.json.gz",
+    "sha256": "cf8e249925d943f25aebe09ce1f36b3614a70ee728783c9abc3162ebecec9e54"
+  },
+  {
+    "file": "ctgov-048.json.gz",
+    "sha256": "84f98007fac5d1bcb12f4ee20b5b2e257ce0da5338ccbe40eb02f066e0241c88"
+  },
+  {
+    "file": "ctgov-049.json.gz",
+    "sha256": "c9cdb4d3d3b55f4752a6ad2c77a6a201c9bafb4141a0c3e3bc4803da323be74f"
+  },
+  {
+    "file": "ctgov-050.json.gz",
+    "sha256": "17520c87202e9531b282529cb0b13ce14ea795bdca2e5a2bdd14451013e100db"
+  },
+  {
+    "file": "ctgov-051.json.gz",
+    "sha256": "73587ebdd47b557e0bbe3f9181219d79c8679d937e143831e51fa925a3b4ba40"
+  },
+  {
+    "file": "ctgov-052.json.gz",
+    "sha256": "e08aaceb2d38c27ce8ead897045f9f3ca5e96617d0ea39172d6e2c2dad5cd713"
+  },
+  {
+    "file": "ctgov-053.json.gz",
+    "sha256": "3fc10d76a679b7d3b978e9a1d7e2085b3570682bc9a5ddd7a8f97ca0eca29551"
+  },
+  {
+    "file": "ctgov-054.json.gz",
+    "sha256": "df4daec9ea72f3c134a960ab4920e53a4cd6e398967104e4b3700a6cfe507237"
+  },
+  {
+    "file": "ctgov-055.json.gz",
+    "sha256": "e8a31ed2c8043f6aba0d1e13134ec2b84c609543e92474ba17e44bd6377119ce"
+  },
+  {
+    "file": "ctgov-056.json.gz",
+    "sha256": "3c0d7c4d5235b426a666de21d41f2698beef5c55f7973a8f7b369682c102e7fd"
+  },
+  {
+    "file": "ctgov-057.json.gz",
+    "sha256": "0e8f79766fb3eee730a0a67df341ec86a2d9ac0a7e760e987f454ab5fd0e2487"
+  },
+  {
+    "file": "ctgov-058.json.gz",
+    "sha256": "a45abc17084d93a522ef1c44e952caf78a4c115dd8d5b851fbbe0f2ff4d9f4cf"
+  },
+  {
+    "file": "ctgov-059.json.gz",
+    "sha256": "0d41913df0134244f46c65d76ca03cfba36026ffad0023e89200a52ed27c1d3f"
+  },
+  {
+    "file": "ctgov-060.json.gz",
+    "sha256": "7b2b18b6b37bc6dad70b099ed093815de5739c783315d583f24c9740b1fad11d"
+  },
+  {
+    "file": "ctgov-061.json.gz",
+    "sha256": "a3a4ec597e33fc028a078a13b4a018b03ed57d3c7238ba961826f31200776079"
+  },
+  {
+    "file": "ctgov-062.json.gz",
+    "sha256": "dd93a59f0e8367be036a5620e9f32f8125f316a59c6eb45e0d14196edeac5983"
+  },
+  {
+    "file": "ctgov-063.json.gz",
+    "sha256": "c63093f96bca1a0a2bb0e62f619909f41bd3640619e854ccf0fd58378e25637e"
+  },
+  {
+    "file": "ctgov-064.json.gz",
+    "sha256": "35ea2b99c91750e396489aebe9c31358454018d64eb018f7187699bcbe155e95"
+  },
+  {
+    "file": "ctgov-065.json.gz",
+    "sha256": "3c63012f2dfd3caf9fc645a674aed5f16193f8b6dfb170409ba49cffcf661666"
+  },
+  {
+    "file": "ctgov-066.json.gz",
+    "sha256": "51da5cd70a0cdc439c0479eadec6d899d409fbc8ed3edba0a7f281aed3ca4239"
+  },
+  {
+    "file": "ctgov-067.json.gz",
+    "sha256": "d748e73dd07a934a50ec8b29c08f29382df164d27740f8c372f4961c7f9350a2"
+  },
+  {
+    "file": "ctgov-068.json.gz",
+    "sha256": "d49991ba9a78d36354976b488cf4544dc176aeb29719a4cf17e68ad038d7a08a"
+  },
+  {
+    "file": "ctgov-069.json.gz",
+    "sha256": "d472484acff65b7c313f3662a0249260a7007e97b9b80345e45370aa069feaca"
+  },
+  {
+    "file": "ctgov-070.json.gz",
+    "sha256": "1aaabc9e8e38809a7a4d0ef91186f72128ba39cd92a0a15c904ede70a3c1b11b"
+  },
+  {
+    "file": "ctgov-071.json.gz",
+    "sha256": "649d0605e611df4f28f68c4b6a361a05b00334bc901a85e146faa680eb824ebb"
+  },
+  {
+    "file": "ctgov-072.json.gz",
+    "sha256": "df6e5dbac65ef33b5e55489cda606b0ceeca7933a9d8947c68bcb714da4e5bb3"
+  },
+  {
+    "file": "ctgov-073.json.gz",
+    "sha256": "7153465ad4053f11fa4b0ac779cc63b6cabb2a97b84f02ad48cf44a39c2c5bfe"
+  },
+  {
+    "file": "ctgov-074.json.gz",
+    "sha256": "b170b04fc35bdb1b8985049d734bf8479d19a0b195e5f072bce83a5023ac4331"
+  },
+  {
+    "file": "ctgov-075.json.gz",
+    "sha256": "59f3c166909720830fe43c9e8c57103ba3e49d1644b7bcac176243539fad9382"
+  },
+  {
+    "file": "ctgov-076.json.gz",
+    "sha256": "2bcc119a4a20d3af112573cec3c2bfd71d238bdf407d56b5899823d3f495ab24"
+  },
+  {
+    "file": "ctgov-077.json.gz",
+    "sha256": "04a84269a439a500798bb60553ffa8de0ece1cbbf223cae311b2af5c21bcab1d"
+  },
+  {
+    "file": "ctgov-078.json.gz",
+    "sha256": "68cdbbf2bc3f9691ff7de5322af15f3865052a1f1b0cbb69df12f7b989323de3"
+  },
+  {
+    "file": "ctgov-079.json.gz",
+    "sha256": "a8023ed4befb9b6eff85bede1f53ac82acb38147da19621714282f7b3d68cda2"
+  },
+  {
+    "file": "ctgov-080.json.gz",
+    "sha256": "8af59fe4f799220b02776606f3cbef44c97129e9533fcfa977bd6a5803831928"
+  },
+  {
+    "file": "debian-astronomy.json.gz",
+    "sha256": "6bb5cc412b36612d9d8b2af101290476c621c7b89b6476aedea232536b3a1fef"
+  },
+  {
+    "file": "debian-biology.json.gz",
+    "sha256": "fc80fea3d0118eb97e980248a8e8d8d9f9bb8f77a32e6617c6790d88df55be28"
+  },
+  {
+    "file": "debian-engineering.json.gz",
+    "sha256": "4ecc58a4b0dfeeb8edb8f724167fb84e38d8737668ae6f54367d6d45c2cba80c"
+  },
+  {
+    "file": "debian-environment.json.gz",
+    "sha256": "d4a6ecf6c1c602b50832dc3413a001e6a0287a1bc000aeb566b412246a6fefa9"
+  },
+  {
+    "file": "debian-science.json.gz",
+    "sha256": "942022bf24a239453b3121180c26b6756373786a66ac282c59df7ceab46cf18b"
+  },
+  {
+    "file": "doajjournal-agriculture.json.gz",
+    "sha256": "b2f5270ab459fea4912a15c485e85676db93a752806103b51a8706b542c6d185"
+  },
+  {
+    "file": "doajjournal-astronomy.json.gz",
+    "sha256": "a64e7fb90acb66d25a92b74c56134fc454ee9625c6b83e91acc434a3f2795de6"
+  },
+  {
+    "file": "doajjournal-biology.json.gz",
+    "sha256": "dec7bcfe9c6fc72bb2c7c898b5118967a3bdde8234aedae405503eb08cf8849c"
+  },
+  {
+    "file": "doajjournal-energy.json.gz",
+    "sha256": "c4922c89954d1749f5b5ea6c5d5ede4c2725d6d1468f5b4186a0415880eb24a6"
+  },
+  {
+    "file": "doajjournal-engineering.json.gz",
+    "sha256": "a8ff0ecd4a453c7b01faec1279dcaf72569038db51980fa66fff212409298c4e"
+  },
+  {
+    "file": "doajjournal-environment.json.gz",
+    "sha256": "4c945cce52df0394ff998fb8d102801dd201e46c28e141cdaa31cb88818cd568"
+  },
+  {
+    "file": "doajjournal-food.json.gz",
+    "sha256": "7b946b26bdf74389e79af9d41c183751a4ae3ef3a0f95132a4587af9fbd80514"
+  },
+  {
+    "file": "doajjournal-geology.json.gz",
+    "sha256": "924de79ec8601147d28308d217bc4335d95839ab517b80cdfa5ce80d8a6dd0ab"
+  },
+  {
+    "file": "doajjournal-health.json.gz",
+    "sha256": "69414cab2ef80796f7ae5a26d6c458b9e7f60ebe9b6221100520de755e5f0c28"
+  },
+  {
+    "file": "doajjournal-science.json.gz",
+    "sha256": "77be7b8b25af9b60843b785b8019f00526e5d013961c2c8f2f6564660711b7dc"
+  },
+  {
+    "file": "ietf-rfc-engineering.json.gz",
+    "sha256": "9f21eabf2b226f3b63f858e68113b77c4cb2020045e84d2a7b14592d635af054"
+  },
+  {
+    "file": "mesh-descriptors.json.gz",
+    "sha256": "f58e6513facef3030f57a7178a5a2582053025a4fa6bfb70e910d3d87c47c74f"
+  },
+  {
+    "file": "mesh-supp-0.json.gz",
+    "sha256": "8f3bf730dd86620d0151e74f33a6d2bf9ac7c26141949072b3818cd6b64b6a01"
+  },
+  {
+    "file": "mesh-supp-1.json.gz",
+    "sha256": "65b71e7a9e0b4f785d6a3816d0200e1a58022c53110f1802ec5a07231ecbf1e3"
+  },
+  {
+    "file": "mesh-supp-10.json.gz",
+    "sha256": "89aaca148d08473bebf9d4cbd100b45870c78ea3f242070068188e1b03efef9e"
+  },
+  {
+    "file": "mesh-supp-11.json.gz",
+    "sha256": "5ff890a5c3b8c710f7a80fdde4e519042782287e80df021cc235a2269e532fc2"
+  },
+  {
+    "file": "mesh-supp-2.json.gz",
+    "sha256": "d7505a986e73ad07a41ef65192bcb43a661da41a6d939d1ecf4eda56457e9299"
+  },
+  {
+    "file": "mesh-supp-3.json.gz",
+    "sha256": "4f9ce2f4a6d80383c2b17395b0531cf1518757ca56048e6df5381b6e18cfaec5"
+  },
+  {
+    "file": "mesh-supp-4.json.gz",
+    "sha256": "99a1858d9634f442e433923283fd7550634701c2f60945e5d9e43a50779b8b20"
+  },
+  {
+    "file": "mesh-supp-5.json.gz",
+    "sha256": "a90910ae47d756cd75aa588f082e56707cd300f84e8e810ab6767e79da85414c"
+  },
+  {
+    "file": "mesh-supp-6.json.gz",
+    "sha256": "8605cd18f9e1aefc8f93ca471981c021220ce34c9dd76e1fda295dc724693e88"
+  },
+  {
+    "file": "mesh-supp-7.json.gz",
+    "sha256": "ab5a085ace80d6da75d354a6ed5e2d0c052821b1b616810c694b9eda6d08e1be"
+  },
+  {
+    "file": "mesh-supp-8.json.gz",
+    "sha256": "330e364d7a4b53cd2b01d952ddbc37493b5076e78e41f95d27931129ae431edf"
+  },
+  {
+    "file": "mesh-supp-9.json.gz",
+    "sha256": "200e168d32b2907b09fbcb41288096ee0c31debfc00be79dcb08a3ad3a409cd8"
+  },
+  {
+    "file": "olwork-agriculture.json.gz",
+    "sha256": "1933ef219f189c485d3d93109ad660c4863edb304da65f619ba59353c1e48af8"
+  },
+  {
+    "file": "olwork-astronomy.json.gz",
+    "sha256": "3edf4082cea2c1e8c4c1e15bd436aba55cbf2649999ea40a9f3c7afdd2e2d969"
+  },
+  {
+    "file": "olwork-biology.json.gz",
+    "sha256": "b82a804599dd3b0cf3eae61f76e19375a83a050f5996add322113f9c83e11014"
+  },
+  {
+    "file": "olwork-energy.json.gz",
+    "sha256": "13c4ab10b5776259ca5128d5e87399880e7e3de46804319d19273507d5599e94"
+  },
+  {
+    "file": "olwork-engineering.json.gz",
+    "sha256": "dc9f9716784a0b688c498476e01534770e919f51f9b7cd305e280b9ca7ce78a4"
+  },
+  {
+    "file": "olwork-environment.json.gz",
+    "sha256": "86e6f7ab29c431722f769af5f0d3076ceb83fa0ea61f4401f0061e6b142b537e"
+  },
+  {
+    "file": "olwork-food.json.gz",
+    "sha256": "93a689668c7a3151e9ccf1dbae1941be1b40263c8b7e1a263c90f8aa7c25cf64"
+  },
+  {
+    "file": "olwork-geology.json.gz",
+    "sha256": "17b010220553ac22f12f533387e84ec20c6fe13a7249d345d9fbae4649e86a8d"
+  },
+  {
+    "file": "olwork-health.json.gz",
+    "sha256": "eb5d60796381fb1735340d2bcb313ce6b62868f61845b62a281cfa847dce5c6b"
+  },
+  {
+    "file": "olwork-science.json.gz",
+    "sha256": "5df0c66f747eaa8f8e937328f70aef92fca0c29ecc0cece4ed4905c7e604e65e"
+  },
+  {
+    "file": "openalex-agriculture.json.gz",
+    "sha256": "168c605dd8e27710a7db60e64d6b184ea1f3be269bc18f9fec14fe76b59713aa"
+  },
+  {
+    "file": "openalex-astronomy.json.gz",
+    "sha256": "d34bf5fdd6079a5a9166e86222e66c97fbaa52dbc8a4b6a2d94b295a055282b5"
+  },
+  {
+    "file": "openalex-biology.json.gz",
+    "sha256": "f620d81065e228b8d3921c06f181a3a34c747428a9d8f5225c06fda7eddf3c7b"
+  },
+  {
+    "file": "openalex-energy.json.gz",
+    "sha256": "d164ed73cc29174006bf85998b4739260b65922f5f1e354943c9c206018a8fd3"
+  },
+  {
+    "file": "openalex-engineering.json.gz",
+    "sha256": "689dc18adb6572a4b6331c5a67c2fb3ca0aa16d23bb95f02109107268d1474fb"
+  },
+  {
+    "file": "openalex-environment.json.gz",
+    "sha256": "c3a7da9437ba53fde20fa3b954b6a1ce02277f8253d846515c7b113dd4dd6a21"
+  },
+  {
+    "file": "openalex-food.json.gz",
+    "sha256": "b1dcc371534595d61d0fc6a88121e843a183f07e9b49588fa87063ed6959e3d3"
+  },
+  {
+    "file": "openalex-geology.json.gz",
+    "sha256": "0a4e5cc554c8e45ffb796af7c01088b0381d6a7d523de2756f9f81a45ceff8b8"
+  },
+  {
+    "file": "openalex-health.json.gz",
+    "sha256": "33a0a44d3daff9f6410c051211e36d6ad6d98ab6c8b69e29ce8580ddb56747bd"
+  },
+  {
+    "file": "openalex-science.json.gz",
+    "sha256": "d64eb49fc315a55d0e4d2fb8f7cb9a72152a00ad069e039c6c5bef35271eed05"
+  },
+  {
+    "file": "ror-health.json.gz",
+    "sha256": "e59d92ee19596941e029cdf6b100580dcf02d568d8c7b18d29ef38f8d18e801c"
+  },
+  {
+    "file": "ror-science.json.gz",
+    "sha256": "012471de403f22c0773f4c8e377d99aab0b5bee1d8f5e495cb9c07e8f50d4112"
+  },
+  {
+    "file": "ukdata-agriculture.json.gz",
+    "sha256": "643c8b20fe2db04c99525cea9097dc13ea8674e44463c00755d7e6952ae6e901"
+  },
+  {
+    "file": "ukdata-biology.json.gz",
+    "sha256": "cfb1e8addeee42e3e947feef62ae5a1c329e2a8e6be9a0a85706d46b123baf15"
+  },
+  {
+    "file": "ukdata-energy.json.gz",
+    "sha256": "eb1cc6ee7bbd4c54508759595b5a545b0173ed89707deca4f1720211fe86d1d9"
+  },
+  {
+    "file": "ukdata-environment.json.gz",
+    "sha256": "9777ca3ddc069257cf9249ae0f35f04b907e018faec2e55b1036a938cf20effc"
+  },
+  {
+    "file": "ukdata-food.json.gz",
+    "sha256": "17ad64f956ef4b91cd1a533d6c5981a8efde1d49be629a5bc1822b863924b6b7"
+  },
+  {
+    "file": "ukdata-geology.json.gz",
+    "sha256": "58e826d6389b591c33d81f3788def4e54e27f618821c52a58f591a8b54f90958"
+  },
+  {
+    "file": "ukdata-health.json.gz",
+    "sha256": "49e204f20f6e5fafb3c605b8104bbe796f875fc2de185a5c1f9ed8b03dad64c7"
+  },
+  {
+    "file": "uniprot-0.json.gz",
+    "sha256": "502d148c70b812e651b291e712acd34b9c663192f678519818bfce54b243f187"
+  },
+  {
+    "file": "uniprot-1.json.gz",
+    "sha256": "542df593c4377251373e43f1044b123cef1af90699a4ff330ed4affbbbad17ae"
+  },
+  {
+    "file": "uniprot-10.json.gz",
+    "sha256": "2ca1358495ae3e56cd4f83f559ec333cd49f9f1a5bafbf2c5581cfa48ec9c0ef"
+  },
+  {
+    "file": "uniprot-11.json.gz",
+    "sha256": "40a8911d56959df4380113454cf55e2e05e2b83449b1a505ef3294e3c6b9636e"
+  },
+  {
+    "file": "uniprot-12.json.gz",
+    "sha256": "2f1ff3a3b7e130a51d8d331a4eda5132fa92f6849013f426c55b961904b8f334"
+  },
+  {
+    "file": "uniprot-13.json.gz",
+    "sha256": "58f911e365b939bcb8f3cdd878ee400cc8e63fd9af2128a3ca002723b73b2b94"
+  },
+  {
+    "file": "uniprot-14.json.gz",
+    "sha256": "07d1c91c409c588bb67bfb5866354c0e7efe58364690f330847734a4a348ae13"
+  },
+  {
+    "file": "uniprot-15.json.gz",
+    "sha256": "e5cb08db446ff4337746ada52a3cecebe7b7028caecb8ae9aeea7d0c7ffe0e9c"
+  },
+  {
+    "file": "uniprot-2.json.gz",
+    "sha256": "50060d650d9207a69a0022805c146299e85288b7f501571b2d9818036368ec13"
+  },
+  {
+    "file": "uniprot-3.json.gz",
+    "sha256": "98807c0aa4da0d29b4ce952ed6beecf1289e12141d141ed92d04d432af79b2dc"
+  },
+  {
+    "file": "uniprot-4.json.gz",
+    "sha256": "db54ce247ffbb53aa7d471b22675fe579ae81084bd9633195ba08c27adc3c9bd"
+  },
+  {
+    "file": "uniprot-5.json.gz",
+    "sha256": "833ec8edc106cea605cad13f9c78d6f6580891f14c6aa050fb3ca96fe9dc7ea8"
+  },
+  {
+    "file": "uniprot-6.json.gz",
+    "sha256": "7f11e68c45de4e836da345e865338a719a5f692e97574a25eae5d77f07e7d542"
+  },
+  {
+    "file": "uniprot-7.json.gz",
+    "sha256": "05473e40f0b5eda9eacdaeba6d026fddd5f5ffcd36673405c8a4c74f802b0049"
+  },
+  {
+    "file": "uniprot-8.json.gz",
+    "sha256": "f8f29cfa727ad5d910421aae40d7f53597e3f5c42d19cea723362d7b6e615307"
+  },
+  {
+    "file": "uniprot-9.json.gz",
+    "sha256": "375607ef8efc01df869a7da7699619da5cb33b1a22d1c154579f571c94719151"
+  },
+  {
+    "file": "usgs-2000.json.gz",
+    "sha256": "0b5821ce733f15191d8465bd3500b34ed5604d190c947e4511714b2f894f48cd"
+  },
+  {
+    "file": "usgs-2001.json.gz",
+    "sha256": "8fc906b4d7e6500b2f30835859a4df427c79dfab0e5d94cd6c8160fc21b617e9"
+  },
+  {
+    "file": "usgs-2002.json.gz",
+    "sha256": "c988d5783ca4eb921784f79b08146368e708f4303190b30854499d48b3b2f307"
+  },
+  {
+    "file": "usgs-2003.json.gz",
+    "sha256": "5ea29b2cf5f0e2217db8ea251b9fd4cfb75ff8abc27321bf7d781b017148e0eb"
+  },
+  {
+    "file": "usgs-2004.json.gz",
+    "sha256": "f29ed5787b3a427d05e35a7757abc15121c2c710704553fce3721d422945c6e3"
+  },
+  {
+    "file": "usgs-2005.json.gz",
+    "sha256": "2feca08a247430bd4b81c8f74eb9f7e58ac9bd9de65d48f97e6f36401c709755"
+  },
+  {
+    "file": "usgs-2006.json.gz",
+    "sha256": "4a485fc6674c778276617e6d10166b79e39be9f928f68eccf0e85bc53aa56dd2"
+  },
+  {
+    "file": "usgs-2007.json.gz",
+    "sha256": "4f3f6c5d7b8df8994dc8bcecbd9f4cea843e0e5b7718dec8122e9191950664ed"
+  },
+  {
+    "file": "usgs-2008.json.gz",
+    "sha256": "bc48e6dce5cbdfda5ab7e4bb3f5dc71e4ddbbbeb3f172809e395bbb07b7ea492"
+  },
+  {
+    "file": "usgs-2009.json.gz",
+    "sha256": "8597490e0b18d9a0921ff0ef2c22b46cddd8fdc2232c211c55bc7fd2bf193301"
+  },
+  {
+    "file": "usgs-2010.json.gz",
+    "sha256": "8c0aee54081a241a45cd97bc8b7014af883d1276b1e25f3a42b9fdff162609cd"
+  },
+  {
+    "file": "usgs-2011.json.gz",
+    "sha256": "44d8721df85893e2e0db5349f6b87431b5845b1e81b658de6c5c739a492e53d8"
+  },
+  {
+    "file": "usgs-2012.json.gz",
+    "sha256": "470694f84fd6cef607f91ad5b597d34851ce3184340133729a02b4232dcb182a"
+  },
+  {
+    "file": "usgs-2013.json.gz",
+    "sha256": "b704cfe997ee9d81d90282d237a300a97a03ce1e4379946b155db1c23d55ac58"
+  },
+  {
+    "file": "usgs-2014.json.gz",
+    "sha256": "4f8fcb046e98fcab552b7a95539cd7798b7c5e43add4bc13b4dff81ab88b362a"
+  },
+  {
+    "file": "usgs-2015.json.gz",
+    "sha256": "736f515f4ad7563b25e7b220e859fb41814f6236002542374c63a21b8419cfe2"
+  },
+  {
+    "file": "usgs-2016.json.gz",
+    "sha256": "dc990e961302af90c308f68bf0f76fccca431e326a49d9fe89414a62e7190668"
+  },
+  {
+    "file": "usgs-2017.json.gz",
+    "sha256": "ff99b444fcc0065b5c95486f2def6b97131d77ed265fb30e6ce9f5753e67204c"
+  },
+  {
+    "file": "usgs-2018.json.gz",
+    "sha256": "d119b74eadca06ef44391e0f8ad212cd1470748715e3c35d8f6af7881d1a5384"
+  },
+  {
+    "file": "usgs-2019.json.gz",
+    "sha256": "f9df99ecceb346957e2189ffa35977b9c9cd2c348ba65f39a5c23fdb9a2430cb"
+  },
+  {
+    "file": "usgs-2020.json.gz",
+    "sha256": "6aaf73dbdea5124b38bcf5c3811075cd108e685a49a7a1ccfe8146aeb40ed674"
+  },
+  {
+    "file": "usgs-2021.json.gz",
+    "sha256": "1f8327d6d048aaba8df8d1260690d7728f19aa354aa076305bd9f57987a4ec0e"
+  },
+  {
+    "file": "usgs-2022.json.gz",
+    "sha256": "f5e5c7c3e4319bf22af4e6345ff2d0514e85c7e293f719b77d42597afb29c7c4"
+  },
+  {
+    "file": "usgs-2023.json.gz",
+    "sha256": "a4e5e8f7379456d2aaf6fb85d0ca01e9684a55311b323cd0f6c990725922f80d"
+  },
+  {
+    "file": "usgs-2024.json.gz",
+    "sha256": "e77ca3e275e02b05336abcca83deec6e2050a936711f8a3a0e76a06c1aeb7764"
+  },
+  {
+    "file": "wbcat-agriculture.json.gz",
+    "sha256": "96c675c408fcca6ff784e4edddea23c47c07a5217b16d033bb63b1125bafbf4b"
+  },
+  {
+    "file": "wbcat-energy.json.gz",
+    "sha256": "9129da493e98fa088eb859ba34859a7594e30c6198d590b18b726a8e1d186ee4"
+  },
+  {
+    "file": "wbcat-engineering.json.gz",
+    "sha256": "91da70f6fad8cbef1615ffd063f30bb7a9e9665a771915eff69682c8269b340d"
+  },
+  {
+    "file": "wbcat-environment.json.gz",
+    "sha256": "0a01abb88d1bb6daf2cbc77acfbee598de235a1938ed6379ba4ca8366c3e1929"
+  },
+  {
+    "file": "wbcat-health.json.gz",
+    "sha256": "ea5fa6d33947547dc7a6a4a47d3d6452d8162a79b9bdca3aa20dbdd38fef2638"
+  },
+  {
+    "file": "wbcat-science.json.gz",
+    "sha256": "d06b9dcf110307bc16e99db6a51e89b8084c7e4da932fd1bc463fa5fc75b8d2a"
+  }
+]
