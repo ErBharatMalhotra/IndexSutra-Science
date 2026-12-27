@@ -100,6 +100,134 @@
     "sha256": "e3c39d37f9c47e459ee8e2bff583d3cc621dd042d842204b34c8122050a753de"
   },
   {
+    "file": "crate-engineering-0.json.gz",
+    "sha256": "91978e19c3b0a4d488028a22547b133851e59646151b6ee0ff3485abe2092f92"
+  },
+  {
+    "file": "crate-engineering-1.json.gz",
+    "sha256": "4bb6c9eeaf3805d633e85f4ca3c0d28474ecd5db5d9277e73bb3ce4068dd5ee3"
+  },
+  {
+    "file": "crate-engineering-2.json.gz",
+    "sha256": "0afbf56901279898f659695fe1671707b0512a153ce12eb720e1eab1c2d617da"
+  },
+  {
+    "file": "crate-engineering-3.json.gz",
+    "sha256": "19a197d00496d572d4a3cca9354103ecd91b89657b7068f1934cd8d322a7bf3d"
+  },
+  {
+    "file": "crate-engineering-4.json.gz",
+    "sha256": "88a3b6d00419cef27cc0af2101038b275e2dabb70bcb753b5a72414c9ddbdaf7"
+  },
+  {
+    "file": "crate-engineering-5.json.gz",
+    "sha256": "d649f3158cc9e5978680a1f274fb50ecd1896334fd24dcb19c14e2270e02af64"
+  },
+  {
+    "file": "crate-engineering-6.json.gz",
+    "sha256": "9687ae03ddad63a704ee69b59aa445f22571bbdae13a15dfc5db54e90b7e18cc"
+  },
+  {
+    "file": "crate-engineering-7.json.gz",
+    "sha256": "59e974e76217fc21ad0306ecb192e48a0caf7f21b2e2b3f9275b76301c1a3adb"
+  },
+  {
+    "file": "crate-engineering-8.json.gz",
+    "sha256": "0d01cd90e39bfdc09386632a858a244c0aca2df9ab0d1d14e6b5b2f735986e3d"
+  },
+  {
+    "file": "crate-engineering-9.json.gz",
+    "sha256": "08ef4811bcbc97b36006d8466f8c5198b27774a984c031861588fc05677a90c1"
+  },
+  {
+    "file": "crate-engineering-a.json.gz",
+    "sha256": "970afc4648b5c54ba969a317439f463463e907e942b4608dabc4a13977643bec"
+  },
+  {
+    "file": "crate-engineering-b.json.gz",
+    "sha256": "6dee6bcb35fc39cfddbc4b0fc42a9ef6a945175f138aa9a83fbb60e875db3c08"
+  },
+  {
+    "file": "crate-engineering-c.json.gz",
+    "sha256": "8b782dc1738ced96c70de2a615b1c252e47188150238cc8ea9fcd66bd0e23299"
+  },
+  {
+    "file": "crate-engineering-d.json.gz",
+    "sha256": "c7470e405033066ed6716ffb88e51a0ac41bc2496bc9205af457976ab386f952"
+  },
+  {
+    "file": "crate-engineering-e.json.gz",
+    "sha256": "14828467e75fa4b6e79dc438bcc1eff1f985033561de56f3bcc6c9f60096590e"
+  },
+  {
+    "file": "crate-engineering-f.json.gz",
+    "sha256": "abf55b47fcd324f5ea93e9281cbedc730b3ecb1f6ef17f405f02e147d4f7910a"
+  },
+  {
+    "file": "crate-science-0.json.gz",
+    "sha256": "c015f84f5ad6943486bca831d5d1f2b552dd997502cee9e58125c45e68962a9a"
+  },
+  {
+    "file": "crate-science-1.json.gz",
+    "sha256": "6d11214be000c52e07adb70e47d1a2f63e92478748ce5fc855ccfa0146745181"
+  },
+  {
+    "file": "crate-science-2.json.gz",
+    "sha256": "892079897ea1be8cf5870fd3cf162e5c33de1cfdcb20987ee9aedf3c31830758"
+  },
+  {
+    "file": "crate-science-3.json.gz",
+    "sha256": "4d2838b7445958d1b8ea851f52cc831de73745226783d492b53b476799b39d08"
+  },
+  {
+    "file": "crate-science-4.json.gz",
+    "sha256": "086f9b99e859eb8ef4605ceee5c66b4729e34612ff394592a29b7d798c2aae1f"
+  },
+  {
+    "file": "crate-science-5.json.gz",
+    "sha256": "4fcf55b6da61e117b957b9394aef10d7eed8034db9f75fecc6839361b79dd191"
+  },
+  {
+    "file": "crate-science-6.json.gz",
+    "sha256": "98ec88ed983b5781100818d23437697fe23165ec70c6e50b1f7ca9efe76153ec"
+  },
+  {
+    "file": "crate-science-7.json.gz",
+    "sha256": "f33ba30d50e7dfde0d9f51c3d58f44a527bd5467db39b70165a02cdff30a46c7"
+  },
+  {
+    "file": "crate-science-8.json.gz",
+    "sha256": "3626f044186a192cea1ac8038add1586876ebb9e7a17532cfe66545c6ab2a932"
+  },
+  {
+    "file": "crate-science-9.json.gz",
+    "sha256": "a2bdd0c2d7d4393904de2bb99b0b10c44fc4cf487cb0fc749a145ee316c226dc"
+  },
+  {
+    "file": "crate-science-a.json.gz",
+    "sha256": "3f2d53a0cfa8294c8a256b97f460eab58256114a4f0247ec4848a539a43d9ba4"
+  },
+  {
+    "file": "crate-science-b.json.gz",
+    "sha256": "74f9e53c55b50fb48d25e18f748f3e096991449a438f7811c345a0782a7bac78"
+  },
+  {
+    "file": "crate-science-c.json.gz",
+    "sha256": "a55417a442d0bb08045e5c5cbc8740d0e6b18b62fe20b0bc62c72bb2a071ca48"
+  },
+  {
+    "file": "crate-science-d.json.gz",
+    "sha256": "3d610f4dffdd9922281a6bdfa66c266c6f0eca8e3c168d06b0de9b9413219974"
+  },
+  {
+    "file": "crate-science-e.json.gz",
+    "sha256": "92aa3c449977fa8d0e76220fcf421807b0b74e1f97a94b15a7abf2efb479ebb1"
+  },
+  {
+    "file": "crate-science-f.json.gz",
+    "sha256": "bc3b85828eb4fcfa1f1f1fe8ff2ac8dbf1960e6040fcc96cf4c467e324179d78"
+  },
+  {
     "file": "ctgov-000.json.gz",
     "sha256": "120b67e7a6bcabd6847812af182da1c566013c1f9c8e86dba2e45a4aa62f3733"
   },
