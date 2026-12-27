@@ -76,6 +76,30 @@
     "sha256": "6e2f095d5f3b9125dc3d74d09f0395e348e997c0e00be8dcfa11adf634420620"
   },
   {
+    "file": "cran-agriculture.json.gz",
+    "sha256": "a3c6ee6b5d3aa9c310c8a844bd84338eef58ce5713e174286c1a28bbdccbfad8"
+  },
+  {
+    "file": "cran-biology.json.gz",
+    "sha256": "7b04b67d9ab6df0cf85cc6159dc2c19ac83badcf81d6ef6604b04d154ea815df"
+  },
+  {
+    "file": "cran-environment.json.gz",
+    "sha256": "525d673cb251e0393e57930a87635d4a66a5036b084e62cbf8ecc6503311ada7"
+  },
+  {
+    "file": "cran-geology.json.gz",
+    "sha256": "dfbca7ba7889fb9e2335bd35a24f27daa00d499815df936c2dbf1900d9ea0985"
+  },
+  {
+    "file": "cran-health.json.gz",
+    "sha256": "ac37ab00cff0a51423834660bbe81305bb1980f47a18877cef3fe07aaae61ca4"
+  },
+  {
+    "file": "cran-science.json.gz",
+    "sha256": "e3c39d37f9c47e459ee8e2bff583d3cc621dd042d842204b34c8122050a753de"
+  },
+  {
     "file": "ctgov-000.json.gz",
     "sha256": "120b67e7a6bcabd6847812af182da1c566013c1f9c8e86dba2e45a4aa62f3733"
   },
