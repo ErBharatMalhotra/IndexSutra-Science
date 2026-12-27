@@ -2402,5 +2402,217 @@
   {
     "file": "wbcat-science.json.gz",
     "sha256": "d06b9dcf110307bc16e99db6a51e89b8084c7e4da932fd1bc463fa5fc75b8d2a"
+  },
+  {
+    "file": "wdentity-agriculture-6.json.gz",
+    "sha256": "74dcfa701dc0748b520368a14699935ffc5d695cbf1b639ac673628ee8e5404d"
+  },
+  {
+    "file": "wdentity-agriculture-8.json.gz",
+    "sha256": "52dd1c731815225582e6506e1393d70dfefb7a9f92b2ddb9c98b54509ed175d5"
+  },
+  {
+    "file": "wdentity-agriculture-9.json.gz",
+    "sha256": "3153bafd751027ca535d757ada5fe7ec6baf655531516a5f232c7f7b306f822f"
+  },
+  {
+    "file": "wdentity-agriculture-d.json.gz",
+    "sha256": "6640a434e2c910aeb1dac9c0c7fc96625c81b4f17e673510d2acd1336a0212e5"
+  },
+  {
+    "file": "wdentity-agriculture-e.json.gz",
+    "sha256": "3609d2890804d7d778f983efedcb25d1504f7cb6eb6f855e7f269d05ca7e0e54"
+  },
+  {
+    "file": "wdentity-astronomy-0.json.gz",
+    "sha256": "667e9e0f2704a3206d415a34169967bff69edc35abc9a5a2788231ece7b2f79a"
+  },
+  {
+    "file": "wdentity-astronomy-1.json.gz",
+    "sha256": "9767ecae5ba76a29db99bfa34b1d8a78f24f921002c422e3559dea4e5818416f"
+  },
+  {
+    "file": "wdentity-astronomy-2.json.gz",
+    "sha256": "3256f8c83ad96668546670cda58d43571f94c53797eec8a1690b4724e418a1a5"
+  },
+  {
+    "file": "wdentity-astronomy-3.json.gz",
+    "sha256": "bb168c1727189f361cf58d8661e9cc980a27c495a4db905917edfc7cae8398e1"
+  },
+  {
+    "file": "wdentity-astronomy-4.json.gz",
+    "sha256": "c4e0280e0da9c3b3f51ebde76f3a9141679d56b0256cc50f206a357e68961fed"
+  },
+  {
+    "file": "wdentity-astronomy-5.json.gz",
+    "sha256": "a5601de1d76c82f73f5d8cdf9f31f94aa2cf171187375550d3360b4516beb043"
+  },
+  {
+    "file": "wdentity-astronomy-6.json.gz",
+    "sha256": "6d111bcf0f45d196191cc8e839275a14c4b0a1ddb20ec0104aab52a804feceac"
+  },
+  {
+    "file": "wdentity-astronomy-7.json.gz",
+    "sha256": "62e0f0450187f42f747416f894fdb6a0ca0a222521ff6b3c7454e8b8d3e9f750"
+  },
+  {
+    "file": "wdentity-astronomy-8.json.gz",
+    "sha256": "13dcf8012af01355a0f60aebe8c5c447b69f3074405f3e0869d9aad4e51bbf5d"
+  },
+  {
+    "file": "wdentity-astronomy-9.json.gz",
+    "sha256": "95a474e5dc2afb330d27069d731494cfa99717d486a454f28669a590c9d08ba0"
+  },
+  {
+    "file": "wdentity-astronomy-a.json.gz",
+    "sha256": "09c6e8c6cf752eb8f5b231036aa08cce1510b9e055f074d9cc91c83b8a62ba18"
+  },
+  {
+    "file": "wdentity-astronomy-b.json.gz",
+    "sha256": "a2e3032db8823595fef3c2550897e6f108543f44a2a5cd015603727fbbb8d80a"
+  },
+  {
+    "file": "wdentity-astronomy-c.json.gz",
+    "sha256": "ab6a88a41377d759718dd08941807db5fbb448c0e1e74aa2d138694280389b0e"
+  },
+  {
+    "file": "wdentity-astronomy-d.json.gz",
+    "sha256": "9dd794b8edbe61bc721158355b662a7eea95dcd41b903a7aadcbec77da8534f1"
+  },
+  {
+    "file": "wdentity-astronomy-e.json.gz",
+    "sha256": "fa07b2d11f4a75109d93ff623bc8123d6f0e4ec555e05d9234a0031388490d36"
+  },
+  {
+    "file": "wdentity-astronomy-f.json.gz",
+    "sha256": "372b55f623faa9acecb6aa97f2be75a5dcbcdcb8433f7f7d749273b27a845079"
+  },
+  {
+    "file": "wdentity-food-0.json.gz",
+    "sha256": "0a664b9e2e93467141c9fa6643ca82d7c46fe116426f0bcc2449287a47e7a97f"
+  },
+  {
+    "file": "wdentity-food-1.json.gz",
+    "sha256": "bf817c643c420a49e21394bac2895880a2821eb056f630f651147b9fa83530fa"
+  },
+  {
+    "file": "wdentity-food-2.json.gz",
+    "sha256": "5c121bbaed13e7424b613cc4994f9717571c6a21bdc6ea36dc6ba9762513e307"
+  },
+  {
+    "file": "wdentity-food-3.json.gz",
+    "sha256": "7bfcc550964d778a1331b87833329abcd498a98864d3e765a69e14514f0e682e"
+  },
+  {
+    "file": "wdentity-food-4.json.gz",
+    "sha256": "1a3047944d68ae55f3c121995f9ae3703b4f78ef59451907d7116759f95e6a2c"
+  },
+  {
+    "file": "wdentity-food-5.json.gz",
+    "sha256": "d8741b791edce1d94d47cd710a9df1e81acebeafdda9bfac450972e66e861f7c"
+  },
+  {
+    "file": "wdentity-food-6.json.gz",
+    "sha256": "6faf9030d2ca86a1f83c430c11f59de655f5037d44bc2d63bc5301de254c79c6"
+  },
+  {
+    "file": "wdentity-food-7.json.gz",
+    "sha256": "d4c59141a9e5fc6fc88c9338e2b9ba36e75719bc32e69e1c1ba2914bdf91ae10"
+  },
+  {
+    "file": "wdentity-food-8.json.gz",
+    "sha256": "014346a42fd6c3c8da1d46e74926dc6fd4fc21e34a1022bff0fc4aaf3cec65bc"
+  },
+  {
+    "file": "wdentity-food-9.json.gz",
+    "sha256": "3b1731875ebaf9d2ae3a003a3239bfaa81c1f9cc8ddceec02168fd4545130f9b"
+  },
+  {
+    "file": "wdentity-food-a.json.gz",
+    "sha256": "8f0f3d55f4b68764c2d2dd48676d90ebcab48bbaad7518e71805bb37ac2cb909"
+  },
+  {
+    "file": "wdentity-food-b.json.gz",
+    "sha256": "42d005f98b1ff177c7904e5eb45b6eac99727f8411f62512df23a58230aa2e4e"
+  },
+  {
+    "file": "wdentity-food-c.json.gz",
+    "sha256": "b08b35b1a8b3ff392696a826ff8ace8847bce0009613c764987e70894be909d6"
+  },
+  {
+    "file": "wdentity-food-d.json.gz",
+    "sha256": "8d75052d0f1e92d3c726e933ce4ed70c510447c43a720953d6570df63cfe3034"
+  },
+  {
+    "file": "wdentity-food-e.json.gz",
+    "sha256": "2b8b53220c34374678f30d43358fb739bf2375117e42646b902d356741dc9fff"
+  },
+  {
+    "file": "wdentity-food-f.json.gz",
+    "sha256": "d70683cfd3598b8ba55f099bd406ccd3c5568dab7d9e2af49c4d3e1791487fda"
+  },
+  {
+    "file": "wdentity-science-0.json.gz",
+    "sha256": "1afd556e8ac152735f519b4d7aa09d0996c41529165a13e5ddda8309061ad4c1"
+  },
+  {
+    "file": "wdentity-science-1.json.gz",
+    "sha256": "7b8055741e3436eac0f2cf30306ba09b3cddcd2d7041dc8ff53fc129366f040e"
+  },
+  {
+    "file": "wdentity-science-2.json.gz",
+    "sha256": "cd418496c59011be1e79d320239bb3d75b1f8b52a54fa72329b98c8b7415014d"
+  },
+  {
+    "file": "wdentity-science-3.json.gz",
+    "sha256": "d73f6c21d33a522d1c2a9d696f1917137beac160195c0aa3224ae711fd76e3b1"
+  },
+  {
+    "file": "wdentity-science-4.json.gz",
+    "sha256": "18954309589f13acf9c28e191ca85fa1d4cb73b6b32dcc285e028ba843e30fcb"
+  },
+  {
+    "file": "wdentity-science-5.json.gz",
+    "sha256": "b31e295ad17668527bc57f415008506b3249bbf1ed9e6d740898610b9f70707d"
+  },
+  {
+    "file": "wdentity-science-6.json.gz",
+    "sha256": "97b9b3bdf28ec27b8d8629eba49523fbcd5601f8628ec528f2a3b203ffe92132"
+  },
+  {
+    "file": "wdentity-science-7.json.gz",
+    "sha256": "6e503f7da2ab9ad83526fe7932ddb3cc2bddfb8d6fbda02a918d7a86aa84d5e0"
+  },
+  {
+    "file": "wdentity-science-8.json.gz",
+    "sha256": "9b954f1daad8769d65579a1a88e199546cb2ed58f8e7e7182d46fa730e3825e7"
+  },
+  {
+    "file": "wdentity-science-9.json.gz",
+    "sha256": "2ddcbdf9f3b5f1ed6539cc73399d3672c6308366be144a587a30cb5f427433a0"
+  },
+  {
+    "file": "wdentity-science-a.json.gz",
+    "sha256": "5f72716d34241fa63b350c4ee8347d01139204ad65486be8039ba82dcf0accf9"
+  },
+  {
+    "file": "wdentity-science-b.json.gz",
+    "sha256": "d35eff08f127e367ecc50445586f4cb5514c7bfca9836d806f0d4d46738e9a0f"
+  },
+  {
+    "file": "wdentity-science-c.json.gz",
+    "sha256": "f4a0725ea1658c2ac2cebb2e94df563caaf8ae0a17dfb7234b50973b59d27e6e"
+  },
+  {
+    "file": "wdentity-science-d.json.gz",
+    "sha256": "14be85c479fc2d1e1e646216ff6c7cf48defe10e9aff177d294a3a15abc13aec"
+  },
+  {
+    "file": "wdentity-science-e.json.gz",
+    "sha256": "3b7c4a7b9f57405a33c98a3acbf744b23705666685fb27cd6ca740ab3b455e0c"
+  },
+  {
+    "file": "wdentity-science-f.json.gz",
+    "sha256": "1882d727ea377a734c53b8bd3668b3868a7d554f24500b240033f182384b4369"
   }
 ]
