@@ -48,6 +48,34 @@
     "sha256": "c0bd0855a7840f377fe5931df6e96f6e313aad95e26caa5002132687c6bd6b63"
   },
   {
+    "file": "ccarticle-agriculture.json.gz",
+    "sha256": "9134dfa08e187e4b0778c401a50e3a429395b06e8ab2578c1edc96dce9632b0b"
+  },
+  {
+    "file": "ccarticle-energy.json.gz",
+    "sha256": "8e67822476d209fe9a50d89591a7d97020d43d07eb81cc8db19cb3667c461294"
+  },
+  {
+    "file": "ccarticle-engineering.json.gz",
+    "sha256": "3d0850da479036dc66349d99bb19303f2dc3ef84fcda2962395da86116611a2f"
+  },
+  {
+    "file": "ccarticle-environment.json.gz",
+    "sha256": "239442b4e78c46026a06b4820048ff8d324a9a6a596321adfd6ad7dc91f13436"
+  },
+  {
+    "file": "ccarticle-food.json.gz",
+    "sha256": "f8405747a2131cfeb243fd81f1f49ebd0d0f56943eff1ffd80d2c15efca283bf"
+  },
+  {
+    "file": "ccarticle-health.json.gz",
+    "sha256": "c0073b1efc71d74c051a3988d0ed2b486b3df12f71dc767dbf16c896778a7001"
+  },
+  {
+    "file": "ccarticle-science.json.gz",
+    "sha256": "6e2f095d5f3b9125dc3d74d09f0395e348e997c0e00be8dcfa11adf634420620"
+  },
+  {
     "file": "ctgov-000.json.gz",
     "sha256": "120b67e7a6bcabd6847812af182da1c566013c1f9c8e86dba2e45a4aa62f3733"
   },
