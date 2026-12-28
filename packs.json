@@ -2088,6 +2088,70 @@
     "sha256": "da8ed7d14ea29b58b63819dbcdf6d2ab5db7317627561675239898a49bb98513"
   },
   {
+    "file": "funder-science-0.json.gz",
+    "sha256": "acf8b25c74a50ee3833356003a0a14353f3eeea13a88fd9ba0e0662844af27c9"
+  },
+  {
+    "file": "funder-science-1.json.gz",
+    "sha256": "a9d66b4182c62f0bb785b44fb15a9192270ed7bd670a3775ae960bfe1392a1c2"
+  },
+  {
+    "file": "funder-science-2.json.gz",
+    "sha256": "debb38d21c966e7c93f0335b9204102a1bebae25631b4c5a1d69f82fd9a2cbfa"
+  },
+  {
+    "file": "funder-science-3.json.gz",
+    "sha256": "b3d2289026b10ff7228f87de62ded3985fee0bba99eaa40da053e75487c30739"
+  },
+  {
+    "file": "funder-science-4.json.gz",
+    "sha256": "582e4b00f8b0b76db276f50da7c0df576d9137dc7c9f7afce7fd029ba5ebc845"
+  },
+  {
+    "file": "funder-science-5.json.gz",
+    "sha256": "d65e7b967079a405181996a6158e82852603828ef32e531cdb586b15a370f3b6"
+  },
+  {
+    "file": "funder-science-6.json.gz",
+    "sha256": "38177c7b9e94f95858571c096ad81ed08c6317e768e52f628783eb45e30e4c5f"
+  },
+  {
+    "file": "funder-science-7.json.gz",
+    "sha256": "4ba1af88a36f93946c8db55cca0aba6d9d11ce1ef6ef5343c5d19c764d9a00d9"
+  },
+  {
+    "file": "funder-science-8.json.gz",
+    "sha256": "8553f0ac40c5c58e004910c42ee96d553e5556edc5accdbf7ecc86d4e1d2ebd4"
+  },
+  {
+    "file": "funder-science-9.json.gz",
+    "sha256": "952b620318500e9b4acebcd68d6bb7f6d0a6a21f9d74ec5c3decbb77ea1df4d7"
+  },
+  {
+    "file": "funder-science-a.json.gz",
+    "sha256": "75adc5c2aa00e4b6f3bd541f0cbe79f975b3f7a99ac07a409678287b9c60a9d1"
+  },
+  {
+    "file": "funder-science-b.json.gz",
+    "sha256": "472eaf1560465efc38875230c39e4ae6b1ff7eeb8cb94082a5788f5b60e1f294"
+  },
+  {
+    "file": "funder-science-c.json.gz",
+    "sha256": "aad9898c6ab6b971e841be21f1eafb2c19881bba97d7f927757bea70466d5d47"
+  },
+  {
+    "file": "funder-science-d.json.gz",
+    "sha256": "f8ed1b505f630a54aa8431899a1f5cbe2ab9579299b89d859ff8cccb444e634a"
+  },
+  {
+    "file": "funder-science-e.json.gz",
+    "sha256": "0d5aed9fbcfc2544c4ac0fe6ee48f9ef261ea550d5f0fa04fd19d0732539fe5e"
+  },
+  {
+    "file": "funder-science-f.json.gz",
+    "sha256": "02c29e59645510ce1d1ab4ef834bd12afc7be41ac6a5247a175cca07435ff621"
+  },
+  {
     "file": "ietf-rfc-engineering.json.gz",
     "sha256": "9f21eabf2b226f3b63f858e68113b77c4cb2020045e84d2a7b14592d635af054"
   },
