@@ -49,31 +49,31 @@
   },
   {
     "file": "ccarticle-agriculture.json.gz",
-    "sha256": "9134dfa08e187e4b0778c401a50e3a429395b06e8ab2578c1edc96dce9632b0b"
+    "sha256": "0cb605c5cd2458ea7c4baad357e331a9b389aaa0cac0dedd1478ddc4e5bae873"
   },
   {
     "file": "ccarticle-energy.json.gz",
-    "sha256": "8e67822476d209fe9a50d89591a7d97020d43d07eb81cc8db19cb3667c461294"
+    "sha256": "ef898cf3162edbceac09366ec4d50d7c235b2387d9875b54f95564d66c829f99"
   },
   {
     "file": "ccarticle-engineering.json.gz",
-    "sha256": "3d0850da479036dc66349d99bb19303f2dc3ef84fcda2962395da86116611a2f"
+    "sha256": "71d87168935d6e50cf0d56fd2624cf55b60f9e0b716e38ebbf0eeda74f624781"
   },
   {
     "file": "ccarticle-environment.json.gz",
-    "sha256": "239442b4e78c46026a06b4820048ff8d324a9a6a596321adfd6ad7dc91f13436"
+    "sha256": "6977f8e20208f1c5710aa2b62996edb02b776da3fe170a793a0dbf426212c179"
   },
   {
     "file": "ccarticle-food.json.gz",
-    "sha256": "f8405747a2131cfeb243fd81f1f49ebd0d0f56943eff1ffd80d2c15efca283bf"
+    "sha256": "fa88365c35e593eed74c5cdcac403d25393749eec358dbec28e1849611379eba"
   },
   {
     "file": "ccarticle-health.json.gz",
-    "sha256": "c0073b1efc71d74c051a3988d0ed2b486b3df12f71dc767dbf16c896778a7001"
+    "sha256": "4313de749cbfc3ab24d028f0529f1d9efe86c7ee40626144b5ae2caf10cd6f33"
   },
   {
     "file": "ccarticle-science.json.gz",
-    "sha256": "6e2f095d5f3b9125dc3d74d09f0395e348e997c0e00be8dcfa11adf634420620"
+    "sha256": "60b7e7f23ae245dd0a3b67c2bdca11b82372deaca560996e722b4b704d316257"
   },
   {
     "file": "cran-agriculture.json.gz",
@@ -2249,43 +2249,43 @@
   },
   {
     "file": "oawork-agriculture.json.gz",
-    "sha256": "ce22786c221d94860aabbf9f81b23088e2abfc6ecf72b248c74878e1469ed8f1"
+    "sha256": "6db71b840c9ec7692ad8895f41df6f93484febc94b1666b4aedf816bb26a2bc9"
   },
   {
     "file": "oawork-astronomy.json.gz",
-    "sha256": "9ebb8108e640485e326bc14ed2028a1b3382394c0342aff509280571d2fb032d"
+    "sha256": "1104c84a23624aaa9ae1cb0369520b780315ba0bd65e446410e3256507390409"
   },
   {
     "file": "oawork-biology.json.gz",
-    "sha256": "adf0ed795a2d5a18327796315680928489c134b0280b5d4d83a0c0caf7869fb3"
+    "sha256": "470e131e7c7c11b300f8c223b837ca61e18c6d12cd71e3e158abfa6b4bc680c9"
   },
   {
     "file": "oawork-energy.json.gz",
-    "sha256": "e20e5528aabd97e6b24f10210890f5fbbf15e993c917e947191dc9869b055221"
+    "sha256": "df54a86e545f652c8fe9df2949587b30195accc86927b7edd4d0eee34c17c83a"
   },
   {
     "file": "oawork-engineering.json.gz",
-    "sha256": "b384d6b4e9817cce6c65c6783ac6af9fc89349a4a401d4a86591661b1fba5d4a"
+    "sha256": "9d30eea0234628dc308fd17886957b88fbc71a29dafd903aba6ca539a0808b04"
   },
   {
     "file": "oawork-environment.json.gz",
-    "sha256": "901fa833791f50daab4a1437938ab0aecd54ebda82b96791c340d0e2b903805b"
+    "sha256": "9753d0a8a23ae62cb74d0c57fdb74c7e33187e153948975fde3e4ae46b842306"
   },
   {
     "file": "oawork-food.json.gz",
-    "sha256": "98000416a61c8a9733339d99c4b678d68081fb7d12365053cd5a1c535d7eda2c"
+    "sha256": "e2a8974b11ad0fd9853c09d1aa58e7b121886da28b20971be2a9134bc1dc9ef1"
   },
   {
     "file": "oawork-geology.json.gz",
-    "sha256": "ab50bb00c95eedc015fe1d5e45b9ee428f644856b1068d35df701e47ab5d5c5d"
+    "sha256": "1775837f081c77aaf1ac762b32dfa4cc5a00f07765d3c097a0502c82838a21d0"
   },
   {
     "file": "oawork-health.json.gz",
-    "sha256": "c8b2ea009a43eb47a26aa2f32b17df296987d816ccdeb465d62fb1fc150313ca"
+    "sha256": "4b3535671c46d6ad26d6d2e49c03f87b3b74eb4ce806a626e53030563f5f4378"
   },
   {
     "file": "oawork-science.json.gz",
-    "sha256": "6a416f6485161601407afb681d9b9076be017acd7bd2670796737d6fa8261b48"
+    "sha256": "2b19581b56a153c679b5b9cfc53a89f0068a3352a016417e39484d733e26621b"
   },
   {
     "file": "olwork-agriculture.json.gz",
