@@ -2376,6 +2376,38 @@
     "sha256": "012471de403f22c0773f4c8e377d99aab0b5bee1d8f5e495cb9c07e8f50d4112"
   },
   {
+    "file": "socrata-agriculture.json.gz",
+    "sha256": "cfd61aa1d0d7ecd07c2a92fc9075b143387fc2f3fd64d6bad4cd3601e71eb14b"
+  },
+  {
+    "file": "socrata-biology.json.gz",
+    "sha256": "e2f29309f8b961129eda41edb5e86123643b70a03c8692797ab8eaad1648e617"
+  },
+  {
+    "file": "socrata-energy.json.gz",
+    "sha256": "c0da96e5946302618ed9c99e5cd1fcb2c8c43cf02a602df89bd9768385a20998"
+  },
+  {
+    "file": "socrata-engineering.json.gz",
+    "sha256": "74d0ba093540a2901fb04057b8234e144ca613ceca542fe5cf6b11a8d871ec1f"
+  },
+  {
+    "file": "socrata-environment.json.gz",
+    "sha256": "56ad811b99e2eaf651becc693a6c1fdaf66e1fb126f00326e4a9d379dfbfe93e"
+  },
+  {
+    "file": "socrata-food.json.gz",
+    "sha256": "e916518fd587cfa79df064c4fb00b0f20f75dec5f44d1022a634a1bc60dc0de2"
+  },
+  {
+    "file": "socrata-health.json.gz",
+    "sha256": "95509c2abee4370fd70bf1309e72a56f969c401b31ff77caef351ad6b8a5de6c"
+  },
+  {
+    "file": "socrata-science.json.gz",
+    "sha256": "cc6efe616eee2ad7b5b0c6a438a053ee23d0062c60074f705f790940152db2f5"
+  },
+  {
     "file": "ukdata-agriculture.json.gz",
     "sha256": "643c8b20fe2db04c99525cea9097dc13ea8674e44463c00755d7e6952ae6e901"
   },
