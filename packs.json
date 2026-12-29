@@ -2156,6 +2156,10 @@
     "sha256": "9f21eabf2b226f3b63f858e68113b77c4cb2020045e84d2a7b14592d635af054"
   },
   {
+    "file": "jpl-small-bodies.json.gz",
+    "sha256": "7008062912dfff8c9e9a6b3c8b4e367dd1a522d2d6af3370b9395710cb49288b"
+  },
+  {
     "file": "mesh-descriptors.json.gz",
     "sha256": "f58e6513facef3030f57a7178a5a2582053025a4fa6bfb70e910d3d87c47c74f"
   },
