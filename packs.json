@@ -2209,7 +2209,7 @@
   },
   {
     "file": "npm-engineering.json.gz",
-    "sha256": "b9e281f86626cc981dfefbf12a2b23960bffe81717e3361aacd1645e8a0e0394"
+    "sha256": "3439cafdf1b357fd19c6b7799abd8e64432a7988fe5517a628a53ba034c19c8f"
   },
   {
     "file": "npm-food.json.gz",
@@ -2217,7 +2217,7 @@
   },
   {
     "file": "npm-science.json.gz",
-    "sha256": "f9aad462744612b2357f8516f70787e0882c584d526ffb24f0fb58f2281953b5"
+    "sha256": "348475741ab131442d38c37172a0c8e30a4051abf59dbe6f9681af47eb1f3ff9"
   },
   {
     "file": "oajournal-agriculture.json.gz",
