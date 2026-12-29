@@ -65,7 +65,7 @@
   },
   {
     "file": "ccarticle-food.json.gz",
-    "sha256": "b8bf4db549350f03eee5a97dd6784a20aec3bf94194bb13e728a7ac425d00cf8"
+    "sha256": "fa88365c35e593eed74c5cdcac403d25393749eec358dbec28e1849611379eba"
   },
   {
     "file": "ccarticle-health.json.gz",
@@ -73,7 +73,7 @@
   },
   {
     "file": "ccarticle-science.json.gz",
-    "sha256": "233646e376b156f0ea5754d0359511ee1359e169052208dc4de7d06d2df94a6a"
+    "sha256": "60b7e7f23ae245dd0a3b67c2bdca11b82372deaca560996e722b4b704d316257"
   },
   {
     "file": "cran-agriculture.json.gz",
@@ -2269,7 +2269,7 @@
   },
   {
     "file": "oawork-environment.json.gz",
-    "sha256": "aefa3d6696651ea8cdee2217b09f6211f683d64244bba96639f21f51e399c5c1"
+    "sha256": "9753d0a8a23ae62cb74d0c57fdb74c7e33187e153948975fde3e4ae46b842306"
   },
   {
     "file": "oawork-food.json.gz",
@@ -2281,7 +2281,7 @@
   },
   {
     "file": "oawork-health.json.gz",
-    "sha256": "5f8b0fdadc3494b1e0aaeb83238c13efa30d69e1d83a1a392ee43283f09f2d40"
+    "sha256": "4b3535671c46d6ad26d6d2e49c03f87b3b74eb4ce806a626e53030563f5f4378"
   },
   {
     "file": "oawork-science.json.gz",
