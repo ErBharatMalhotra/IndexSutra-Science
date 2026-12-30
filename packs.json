@@ -2620,6 +2620,10 @@
     "sha256": "e77ca3e275e02b05336abcca83deec6e2050a936711f8a3a0e76a06c1aeb7764"
   },
   {
+    "file": "usgs-reports.json.gz",
+    "sha256": "cbea219b3e47d9645f622fd4d2da53a34d30600756f2cdf057803d5b1d791142"
+  },
+  {
     "file": "wbcat-agriculture.json.gz",
     "sha256": "96c675c408fcca6ff784e4edddea23c47c07a5217b16d033bb63b1125bafbf4b"
   },
