@@ -2084,6 +2084,1030 @@
     "sha256": "3394c53b42e37fa8d15d08161c0150fd78d04de1184288b28866c1e46f9e5fb6"
   },
   {
+    "file": "fdc-brand-00.json.gz",
+    "sha256": "ab5996c2d1384ad010684cb06ee40492a922e24358b369c28c1f293f9c4791e4"
+  },
+  {
+    "file": "fdc-brand-01.json.gz",
+    "sha256": "88fbf89c1a4c481243ef025548751e7fb11406e40066b8e37471ca6ab9e5e9b8"
+  },
+  {
+    "file": "fdc-brand-02.json.gz",
+    "sha256": "0221d9b1b03482e11ffdcda04cb39dfeb8a016adac3f1aed4be9ef6a2aea474b"
+  },
+  {
+    "file": "fdc-brand-03.json.gz",
+    "sha256": "012d0773b717e6d15dc5b8d28dae352554217790d03a7f99d01819b66bd3898b"
+  },
+  {
+    "file": "fdc-brand-04.json.gz",
+    "sha256": "16eebf414d9eeef97a98d30f2d1a0452694f5ba92f29f842428d5a25e9d2a729"
+  },
+  {
+    "file": "fdc-brand-05.json.gz",
+    "sha256": "034b1d4cfbd3b3902c3948d82061078ef1afe4a64af69945eebc9ef4293c6d71"
+  },
+  {
+    "file": "fdc-brand-06.json.gz",
+    "sha256": "05194d5b35f6c36a1abeee54dea5430aca24df3492ac4dc98c7e581ba2738053"
+  },
+  {
+    "file": "fdc-brand-07.json.gz",
+    "sha256": "99c2e617687ce3200e2eb4cc17c4f0cd99635a373f048c48d1b00023c1ddc98b"
+  },
+  {
+    "file": "fdc-brand-08.json.gz",
+    "sha256": "4b1711f61302e5f21c028b6e3e42f03b936137a634c11c2a8bbd803fabff492f"
+  },
+  {
+    "file": "fdc-brand-09.json.gz",
+    "sha256": "9d5c5798efaa45df1e8f011a2e060690d7440f15c995b717440416d2fd3267e5"
+  },
+  {
+    "file": "fdc-brand-0a.json.gz",
+    "sha256": "a40339de2f98f55baeae8ca333f3e9650cef0f052c8b736013bd00f344f39942"
+  },
+  {
+    "file": "fdc-brand-0b.json.gz",
+    "sha256": "10262e52bf093a7416e02b12aba60c2e84d7d61bc3042b06d575d2e18f61806a"
+  },
+  {
+    "file": "fdc-brand-0c.json.gz",
+    "sha256": "17c924ccb101ec607c5cf735be21610c6d8c6f17e7b3d50786261373ef6d1099"
+  },
+  {
+    "file": "fdc-brand-0d.json.gz",
+    "sha256": "beb6305be669add1596f7f0052b36ed130d82ac877c6f14ce7352245e9aca5c2"
+  },
+  {
+    "file": "fdc-brand-0e.json.gz",
+    "sha256": "9c8b7a1927887f57ab278b35f54fde82ed47f61b32323ede16d159de6af9ae0c"
+  },
+  {
+    "file": "fdc-brand-0f.json.gz",
+    "sha256": "0988fc487e6f2f2de5afec9883470b8fb0110f3a89ac01134fa3cac6fbf193b9"
+  },
+  {
+    "file": "fdc-brand-10.json.gz",
+    "sha256": "496b43b7892bc368d7fc659e1b2801c06d3465bfe5f253b1a9c6ed874cd15f70"
+  },
+  {
+    "file": "fdc-brand-11.json.gz",
+    "sha256": "20174403f7f32641e5def1ca0b387b5b1891d295be67b5013ed0b0cd2d67fc2e"
+  },
+  {
+    "file": "fdc-brand-12.json.gz",
+    "sha256": "82a8562cce0b91c0e83bb2d3beeb0521f95a2823abab1b8b4f34a004d0c3d8e0"
+  },
+  {
+    "file": "fdc-brand-13.json.gz",
+    "sha256": "477d6f9d17ab89f0c32cb68ee7cbbde4ef47a82699f67ef688b8774630987af1"
+  },
+  {
+    "file": "fdc-brand-14.json.gz",
+    "sha256": "595bc647914834a74ba5ff7d0629b213222823deae6c5bb95e6e8eccc9d6a46e"
+  },
+  {
+    "file": "fdc-brand-15.json.gz",
+    "sha256": "edab594ee10e5a4d4b95a7a0b4b7dcd55b00982c79dd4b6a8e8736dbda0babfb"
+  },
+  {
+    "file": "fdc-brand-16.json.gz",
+    "sha256": "6b50030a4be1f3e9fbd85eb79bed062d3cc76e4b8b5b93d352379fda41c4e4e5"
+  },
+  {
+    "file": "fdc-brand-17.json.gz",
+    "sha256": "130d5c7dda1410a9732a76ce0ec5c7fe1b5220a6cbe59d590129341f109ac985"
+  },
+  {
+    "file": "fdc-brand-18.json.gz",
+    "sha256": "76e8d63c511712bb59c4ae1203fba0b67fb6c166d0eb0d75ebeb0f7e4b48ec18"
+  },
+  {
+    "file": "fdc-brand-19.json.gz",
+    "sha256": "37b47785c4828d20e8e1b441279ccafefc0cdde59bf6798a94a5de72c658a81d"
+  },
+  {
+    "file": "fdc-brand-1a.json.gz",
+    "sha256": "3bbb97f4e3a21cace20d2b6040ded7971c11be40f4523c5fc420f31b56a247e0"
+  },
+  {
+    "file": "fdc-brand-1b.json.gz",
+    "sha256": "d818a59f1aed41d9b427a36a35d762491297510805e37bbe8624e2a9bf581e5c"
+  },
+  {
+    "file": "fdc-brand-1c.json.gz",
+    "sha256": "0734538071a605229e9c0ebb9eb9068d822a5244a30d4e5dcb7750947843bb3a"
+  },
+  {
+    "file": "fdc-brand-1d.json.gz",
+    "sha256": "f9ca94df95aaef24c7c05781538ef18f2c1bdbffc3067cb505859ab84f514dc0"
+  },
+  {
+    "file": "fdc-brand-1e.json.gz",
+    "sha256": "028fcd3ddbd82413b4dd893ee2425802f7d98f3a487a883e026b3d9290b61842"
+  },
+  {
+    "file": "fdc-brand-1f.json.gz",
+    "sha256": "be6397a416a26c7579a897c110cd202bd5b065687ce3b90a960727294a35653b"
+  },
+  {
+    "file": "fdc-brand-20.json.gz",
+    "sha256": "8fcfd2b87943c90f69b1137a138d0498fa12ea8074e3869ffd932308e81f701c"
+  },
+  {
+    "file": "fdc-brand-21.json.gz",
+    "sha256": "ea6fce88bb8224eee460c0fe9c01e6f3b70e30b44bca4d079e5b8c7cb4036586"
+  },
+  {
+    "file": "fdc-brand-22.json.gz",
+    "sha256": "6a8ca85b170d6ff5c63d3f682a50b39530b27064c0e055a55675fec9e7ff619f"
+  },
+  {
+    "file": "fdc-brand-23.json.gz",
+    "sha256": "ee2489fd35a97aa3154b53fc57c86767d5665e3b07865d82937f24828ed89b6b"
+  },
+  {
+    "file": "fdc-brand-24.json.gz",
+    "sha256": "a14922c2f64659f4cdac87a699ca73113e7254e27b7b8203852ce9abd1961304"
+  },
+  {
+    "file": "fdc-brand-25.json.gz",
+    "sha256": "0e65172fdc06e1568390b830ce7a5934dc5143e857ebe8d8f2b09ca321c3972e"
+  },
+  {
+    "file": "fdc-brand-26.json.gz",
+    "sha256": "17a2032cc28e0f1bff7be3f38ced60de245ad2f91d6698ee3935b50935d6f43e"
+  },
+  {
+    "file": "fdc-brand-27.json.gz",
+    "sha256": "f1f71f79fbae4c450ede88d7f5c4ff504960032656ac2f34d001cd3f46c26718"
+  },
+  {
+    "file": "fdc-brand-28.json.gz",
+    "sha256": "90dc7c1eaf1b8b53b0b7134928a70dce6322ceb379cbbb59998ff67b8101a94d"
+  },
+  {
+    "file": "fdc-brand-29.json.gz",
+    "sha256": "96b86849c9296826718794cf1fddde0771406c961091c2a5bdf0ae0615616dfd"
+  },
+  {
+    "file": "fdc-brand-2a.json.gz",
+    "sha256": "1f786be779189c7cd896f232c3394a01eeda489bbc34d7121aee54b6c49e0f29"
+  },
+  {
+    "file": "fdc-brand-2b.json.gz",
+    "sha256": "deb5d556c6c4b68ff232e6a54f0a86cba07dd99e028b8ad0bd91a305e9208a85"
+  },
+  {
+    "file": "fdc-brand-2c.json.gz",
+    "sha256": "34b7366892e3a51e381414cbf6367cd9ba07e766fd8026af63cf5d57173070a4"
+  },
+  {
+    "file": "fdc-brand-2d.json.gz",
+    "sha256": "badaa7ab3416e05f0f317cb2a00b4e3332922984a2ebbeba8b79d28000debcb2"
+  },
+  {
+    "file": "fdc-brand-2e.json.gz",
+    "sha256": "28a6c21f76d510fda3808485430a3acac59c70d65bf89ae9ea0ab5aa92bdc698"
+  },
+  {
+    "file": "fdc-brand-2f.json.gz",
+    "sha256": "215777d8e6e545fffdb772b3ec0e3c450495717b0d46dd0a4c160ab6087cfd65"
+  },
+  {
+    "file": "fdc-brand-30.json.gz",
+    "sha256": "85be8e7d46134cefa61e5ddfb18e69cac9cd618a82a9114797a3e8e9818b1249"
+  },
+  {
+    "file": "fdc-brand-31.json.gz",
+    "sha256": "a05e8c50f72e41c0029679262ff4b6f7b234ae047e925fc025a6769af63b27d4"
+  },
+  {
+    "file": "fdc-brand-32.json.gz",
+    "sha256": "1ca9e0a8e30c3c7d7bf68d3df9e42016c577473a67bfdaba275bdc9d7485cb8c"
+  },
+  {
+    "file": "fdc-brand-33.json.gz",
+    "sha256": "4a43d86cb2d9a101d281c9baba6f4c4063e1424adc25640030b3400f1586de97"
+  },
+  {
+    "file": "fdc-brand-34.json.gz",
+    "sha256": "79062d1a4fdd6d5d5b869add09dff3f19d93be13fa3a8da45fa5b1082922ba02"
+  },
+  {
+    "file": "fdc-brand-35.json.gz",
+    "sha256": "9b77802c0f8c4ba0ab72548d82aa836056287e8e13401eea5d8e706358046709"
+  },
+  {
+    "file": "fdc-brand-36.json.gz",
+    "sha256": "d0f89f2e458e0e11dedb57472bfda11fc4704787ff6055945941e2f3101f4c59"
+  },
+  {
+    "file": "fdc-brand-37.json.gz",
+    "sha256": "952cf60de2a8f5e94a9d8054f0b91a2c63543487128091deadd9cb48fce452df"
+  },
+  {
+    "file": "fdc-brand-38.json.gz",
+    "sha256": "693de20f4fbdfd0d781d4d81cb06334768378deeb6bc5afa26fc9492c6793eea"
+  },
+  {
+    "file": "fdc-brand-39.json.gz",
+    "sha256": "5751a26040036d3363e03d215194637af7f8ec5564e2212918a9fee743c097b4"
+  },
+  {
+    "file": "fdc-brand-3a.json.gz",
+    "sha256": "4052f53dea072f3819968602773c64c46daa3fffcc8147f5a3e7522a2de84db3"
+  },
+  {
+    "file": "fdc-brand-3b.json.gz",
+    "sha256": "c0860eec2c1887c2921a06434d25f2d3e80e86f4b1f48f0c56cd63be3e8a4f03"
+  },
+  {
+    "file": "fdc-brand-3c.json.gz",
+    "sha256": "e4f1873983c52bfb5e31084fd0b7cc2c79b1a73ad6f4927b617b9c354629d41b"
+  },
+  {
+    "file": "fdc-brand-3d.json.gz",
+    "sha256": "b84138ec201c45203ccd3e7ca869c0c8aa792ac8b52e57c0d6a0967b50ef0f1e"
+  },
+  {
+    "file": "fdc-brand-3e.json.gz",
+    "sha256": "aa6f1af4118d48fbc72c45387572b2340cc900a3b31f5780cb59b1243d7277ad"
+  },
+  {
+    "file": "fdc-brand-3f.json.gz",
+    "sha256": "1122c5257431f267988867974cb700d9bb627d6d34b665ca5fcb968ca9681b3e"
+  },
+  {
+    "file": "fdc-brand-40.json.gz",
+    "sha256": "34adcc3cb70a69353e735cfb38bb3b91c9ea425539085cb042da52427e0069df"
+  },
+  {
+    "file": "fdc-brand-41.json.gz",
+    "sha256": "b458004bd6c08b3f3327b236369a6291b2e9426c28717286e99839acf286497c"
+  },
+  {
+    "file": "fdc-brand-42.json.gz",
+    "sha256": "03180b28272e28b53e4db92c5a741e9164e3218018ad5638a4ffa144826db715"
+  },
+  {
+    "file": "fdc-brand-43.json.gz",
+    "sha256": "aea363e68c66ef936caaafefa8f493727a4b51afcaff4fa474198b3db7364d0a"
+  },
+  {
+    "file": "fdc-brand-44.json.gz",
+    "sha256": "4396a27e4262ebc9fbb2d39093cab158ffdf083affdc03dbbc95a9c87c16d2a2"
+  },
+  {
+    "file": "fdc-brand-45.json.gz",
+    "sha256": "d96e37b8334e7feb8426450a88316da3c6c63c327f70dc9cc0309a921b5ee5f6"
+  },
+  {
+    "file": "fdc-brand-46.json.gz",
+    "sha256": "2aa3a10ed12db4f232d0822c1ded752a52f750f0a8ba40f910c7dee7e7565aeb"
+  },
+  {
+    "file": "fdc-brand-47.json.gz",
+    "sha256": "5e543ad6113fa4dfb25c95e23121a09553bd395f2b60b27f5c15ca314246ce65"
+  },
+  {
+    "file": "fdc-brand-48.json.gz",
+    "sha256": "031a82b2d19977243a05700519fd37bce208807608dc173b24a0886462f5d35e"
+  },
+  {
+    "file": "fdc-brand-49.json.gz",
+    "sha256": "d1eaf10d81833f92308c9451dd99fb5f1850139d2c2a1622c1a0713cd0575441"
+  },
+  {
+    "file": "fdc-brand-4a.json.gz",
+    "sha256": "527ec3dd66b83085a3944a30d5bc1f879eb5aa3e6f7729aee0296d7ec551e1ae"
+  },
+  {
+    "file": "fdc-brand-4b.json.gz",
+    "sha256": "8b89013291734e4f06b58c1426e09b25539847dd86fd85e9f3cf313e72ae9f79"
+  },
+  {
+    "file": "fdc-brand-4c.json.gz",
+    "sha256": "e3316297c2e0f1d25b027f2394972aa3aa56e199b70d52524d943e7e2507846a"
+  },
+  {
+    "file": "fdc-brand-4d.json.gz",
+    "sha256": "c6b0c7059a993fb87485645a0d79d24099da59b61682577aec155fa6afa1b24d"
+  },
+  {
+    "file": "fdc-brand-4e.json.gz",
+    "sha256": "f52abd8e3aaf5194e16e350028871c96d7201b8a743e17451acc4598bf84ed55"
+  },
+  {
+    "file": "fdc-brand-4f.json.gz",
+    "sha256": "b7cb38405ed5c67fb0c6eb08cb3a936579c5c3ec5d7821e9ca15debbf3366d46"
+  },
+  {
+    "file": "fdc-brand-50.json.gz",
+    "sha256": "90725410f1153efcf783de3f0cfe14afceb6e8eb63387c4cddd977c0d8c54caa"
+  },
+  {
+    "file": "fdc-brand-51.json.gz",
+    "sha256": "b96912e85cc317c35a7ec3a6871bcbf20244eda382ae48754f355823bfb3f49a"
+  },
+  {
+    "file": "fdc-brand-52.json.gz",
+    "sha256": "c86f1be56a73b1091d1a4c2893b6bc482b2d004aaf70c33a1b826d93ad13599a"
+  },
+  {
+    "file": "fdc-brand-53.json.gz",
+    "sha256": "b750e320fdcb4160dc6122a6444fb32dd2ac954a701c939cc4d836dcc36b5e30"
+  },
+  {
+    "file": "fdc-brand-54.json.gz",
+    "sha256": "950e08d00740e27a7d02d3133b6ec8df990fc37c28d00434e79492e269238074"
+  },
+  {
+    "file": "fdc-brand-55.json.gz",
+    "sha256": "1a8a96d7d4b8eac1fc0b21d43aeaacaf224aa8f3383ba518fa5b339f984e7a1e"
+  },
+  {
+    "file": "fdc-brand-56.json.gz",
+    "sha256": "7734edca5f72a2cdd938f0083472af6a437293f5cccdb45518e6763768e5b9fb"
+  },
+  {
+    "file": "fdc-brand-57.json.gz",
+    "sha256": "4503db83a36ec51ae3eab429923c827caee4b6bf2c6282b70da7c8435c13bfbd"
+  },
+  {
+    "file": "fdc-brand-58.json.gz",
+    "sha256": "247e5563199cf9a74c44a08e8819d683cb595b53004f3ef23324aa060330f1a4"
+  },
+  {
+    "file": "fdc-brand-59.json.gz",
+    "sha256": "b47adcd6600ca61d1c5b495d4817b9d33256dc0ebd6348398c03371132440442"
+  },
+  {
+    "file": "fdc-brand-5a.json.gz",
+    "sha256": "66ab33e2d06d44a5dc835dfbca8a642946c461c1118f6c0d51ef62c514789316"
+  },
+  {
+    "file": "fdc-brand-5b.json.gz",
+    "sha256": "58f1b45913e4ae960dbe200bdb537b81509a390826f30f82447fc0df51fc3a6b"
+  },
+  {
+    "file": "fdc-brand-5c.json.gz",
+    "sha256": "354982fe4efc01da5032e7e8d5a9b2e7b02d14ef8dcc640ba78d008bda280e91"
+  },
+  {
+    "file": "fdc-brand-5d.json.gz",
+    "sha256": "4093a7534f88bdb1707c6ea57127eaeef3fa8e8555d8bb877e0ede723b6544be"
+  },
+  {
+    "file": "fdc-brand-5e.json.gz",
+    "sha256": "3c0e47dc5e1c54b1581d3e364877c0527224e3b6782ceed6e394e35cdcb6a490"
+  },
+  {
+    "file": "fdc-brand-5f.json.gz",
+    "sha256": "5514759aab88adc57da24c7e332810d7863aa6b9c518da824266816c0d9d7fd1"
+  },
+  {
+    "file": "fdc-brand-60.json.gz",
+    "sha256": "32294acf17055f691770a28a969b02d664db767063a51a569fb56a051e6dfbbd"
+  },
+  {
+    "file": "fdc-brand-61.json.gz",
+    "sha256": "20110a5567759e9c8072add606a72909df38968318d8eaced44d20e448ecedf2"
+  },
+  {
+    "file": "fdc-brand-62.json.gz",
+    "sha256": "70be0f4e83dbba98eccb35d572e9044731d3c35ef3ce1dd060a17352152a70ab"
+  },
+  {
+    "file": "fdc-brand-63.json.gz",
+    "sha256": "a6e07444803c53753bc4dd69a45c7687c1335eef88f7d1208401639a92ea15d2"
+  },
+  {
+    "file": "fdc-brand-64.json.gz",
+    "sha256": "2633fa07f85633e1960b23bc0f6af87f7a81d1cd36333d2e2657a0d63b6c254d"
+  },
+  {
+    "file": "fdc-brand-65.json.gz",
+    "sha256": "9063a7bd61ec6d650dc3631edae90d5f5a5abd34bf02ef4af37eb07f7e3b1d88"
+  },
+  {
+    "file": "fdc-brand-66.json.gz",
+    "sha256": "9a4f98e2ed3a8a01fd6c0fc03d749a5c89e04dc6bfa04b516b37192e59fb6b62"
+  },
+  {
+    "file": "fdc-brand-67.json.gz",
+    "sha256": "591fe13326e7a5e58856f6d06b550d2c0d4fb67bfbc635694e35e056e0d9a8d4"
+  },
+  {
+    "file": "fdc-brand-68.json.gz",
+    "sha256": "380ada4038f801e51e7be3159444691836d4253e3c23581700ec27608b0ac885"
+  },
+  {
+    "file": "fdc-brand-69.json.gz",
+    "sha256": "94d0684becbfe280894d1e3458109d12f8314d09c1d29f9a35c7822e35aaa7ee"
+  },
+  {
+    "file": "fdc-brand-6a.json.gz",
+    "sha256": "9def69e81a24ed6ea9e518af8594dd7c5a65dbfcb316ddb1672451900a484076"
+  },
+  {
+    "file": "fdc-brand-6b.json.gz",
+    "sha256": "a39d43a73e36921bf5b4440d6e2cd6ce443b9c628e58f766c14feab2e3af5ec4"
+  },
+  {
+    "file": "fdc-brand-6c.json.gz",
+    "sha256": "799d520b957dbebe56dd9f357f4a445b95b09647d998aae13410f67104999f62"
+  },
+  {
+    "file": "fdc-brand-6d.json.gz",
+    "sha256": "549097a340779fe9979140ef8b04b4c52defb8186871c5653189b7e7727fd611"
+  },
+  {
+    "file": "fdc-brand-6e.json.gz",
+    "sha256": "f2bfe2e7063ebd88abd906b01a337f21ca604fc86e951349b2ebd0aab1d755e7"
+  },
+  {
+    "file": "fdc-brand-6f.json.gz",
+    "sha256": "a189234f345e459097d2bd52df427414b28bec15544ec668cf9f21847702681b"
+  },
+  {
+    "file": "fdc-brand-70.json.gz",
+    "sha256": "db4a71d534eeb07bfce86127abb56a1c63a8b52c3fdbe5b204db67c234943888"
+  },
+  {
+    "file": "fdc-brand-71.json.gz",
+    "sha256": "ef4be6f442af900d10cb5106217a8e7318e3b7dc953019912b12ce6b9cea35b2"
+  },
+  {
+    "file": "fdc-brand-72.json.gz",
+    "sha256": "0b1bd7282c6f7467377bef63cf1be520c23f2f4f2c46f0ca0891c86576153f22"
+  },
+  {
+    "file": "fdc-brand-73.json.gz",
+    "sha256": "917b62d7f50bc7ccab4da714558e9319bbb843a92abb71a6cdea98cf69d9985a"
+  },
+  {
+    "file": "fdc-brand-74.json.gz",
+    "sha256": "0b482d03133153ee651e1f212d1f11b8be5f5b6197b86a16ff377ecf6498de58"
+  },
+  {
+    "file": "fdc-brand-75.json.gz",
+    "sha256": "562ece4547424dadc27a5acdf3c6cf432ad330fc302108c0bc3ed4f9d4c7aeec"
+  },
+  {
+    "file": "fdc-brand-76.json.gz",
+    "sha256": "c8e77783e53c6537e53625c7190a1af004bf0cfad408e7ec70d59660ff39a475"
+  },
+  {
+    "file": "fdc-brand-77.json.gz",
+    "sha256": "a2b4ad167b307d4ea369f24510b7435bc393af81bc142ca66ce5122f4825d051"
+  },
+  {
+    "file": "fdc-brand-78.json.gz",
+    "sha256": "1caa3c23965248bdaf833c199f43b685d65f0c9d1a1e713b6df0d332836211f8"
+  },
+  {
+    "file": "fdc-brand-79.json.gz",
+    "sha256": "fafa9fe8d2138763355ef9821ccec80d3d09e700e9d9292cb04dcad4098bc2ec"
+  },
+  {
+    "file": "fdc-brand-7a.json.gz",
+    "sha256": "1a2f3d9372b719c25dc6809aa71d207d36237f069ec842c3ef3c8f16e7212ad7"
+  },
+  {
+    "file": "fdc-brand-7b.json.gz",
+    "sha256": "16d8bba93c921e4fd2973a3d25b7090c62ae5743c962de05bd78a17509f17908"
+  },
+  {
+    "file": "fdc-brand-7c.json.gz",
+    "sha256": "9ab8cabef4dbfadd64baf7d6cc72c8850f42e8a7da6b03dda545c9ecc03f82ec"
+  },
+  {
+    "file": "fdc-brand-7d.json.gz",
+    "sha256": "5053a8f6953956088f9ea9daeff2825f7010ce020c72a6d7cc07cbafc445361b"
+  },
+  {
+    "file": "fdc-brand-7e.json.gz",
+    "sha256": "4b309ec0e9730974f370c710cbcb51f10d3b5aae8a1c570128a885fa36cdb299"
+  },
+  {
+    "file": "fdc-brand-7f.json.gz",
+    "sha256": "cde7a3a550cdea2d421455a29d6dbf05ca7b56979134a3c4652775f747a4a5ab"
+  },
+  {
+    "file": "fdc-brand-80.json.gz",
+    "sha256": "217682e4b00a321ed85527f5d15971ead55cedef72dac1ae7a4662ba64afcc5c"
+  },
+  {
+    "file": "fdc-brand-81.json.gz",
+    "sha256": "95d2a58f04f3acdfab51abbd8f55ac52e49cadcbac73402bef9b7e8a297f68ee"
+  },
+  {
+    "file": "fdc-brand-82.json.gz",
+    "sha256": "317041531a115fdff6438d42c585e1d11a19fe91c48a6933fb33de2e5cbcf253"
+  },
+  {
+    "file": "fdc-brand-83.json.gz",
+    "sha256": "d673cf7dc88acb0e8baa499474efa4e326459de3a5c103412ccb87cd483c7f18"
+  },
+  {
+    "file": "fdc-brand-84.json.gz",
+    "sha256": "e22bf7986157646648636c5501c2fea9c8fd69a778891565e2ac347c6ba35b70"
+  },
+  {
+    "file": "fdc-brand-85.json.gz",
+    "sha256": "b84186c8ab7412a14e523078d41f1f3e53912b5d8ea9c3ab02551d6c003ab9c8"
+  },
+  {
+    "file": "fdc-brand-86.json.gz",
+    "sha256": "94d9b9388e58961e1d8adce6801f27f519cf12925d999b16cf89a581136cbdfb"
+  },
+  {
+    "file": "fdc-brand-87.json.gz",
+    "sha256": "1c61db796835d56acddf11f29db1cf6c4afad9e3737c9de29dfcb8da83db734a"
+  },
+  {
+    "file": "fdc-brand-88.json.gz",
+    "sha256": "11091bbb44e7d050afdf10723cd000af3c19c2ddaa9d7638ba739a5b553c10c5"
+  },
+  {
+    "file": "fdc-brand-89.json.gz",
+    "sha256": "83af956fa51db3a9cb335c524cc05974e0042776f84bf25996aafbe64c5f10de"
+  },
+  {
+    "file": "fdc-brand-8a.json.gz",
+    "sha256": "c5b06c8971a3357f5ffae0ae039ba3b32ddb526a2aa9134aa0f3e725a49fd76c"
+  },
+  {
+    "file": "fdc-brand-8b.json.gz",
+    "sha256": "94c4a66f4b4f9bee2b3740158c8a42b5d76faaffe91e8a9804813a448167a565"
+  },
+  {
+    "file": "fdc-brand-8c.json.gz",
+    "sha256": "5bec0192e95743e312970c98c7c8a654ad03e5a6137c744f483f5a8bbec1b53a"
+  },
+  {
+    "file": "fdc-brand-8d.json.gz",
+    "sha256": "756aee90675a2c73d83317b853e8bf437e99881bf1ba213eedb209ded7514e2a"
+  },
+  {
+    "file": "fdc-brand-8e.json.gz",
+    "sha256": "b9f897712dac71eee29895ffca7bcc39d1646af1195198663f31a119133d15fc"
+  },
+  {
+    "file": "fdc-brand-8f.json.gz",
+    "sha256": "bb2bbb5faec9c2e9fba068d77ab58bb6fdb9a4e2ecab00eacacbfab56390cf0c"
+  },
+  {
+    "file": "fdc-brand-90.json.gz",
+    "sha256": "0ef095e189ceb206b39d9d81f0be9c78e6b0e094bc3ae30850a1d975251cc5a8"
+  },
+  {
+    "file": "fdc-brand-91.json.gz",
+    "sha256": "f780569b5b12e7e399942893eabf107f2b73304416989c1164af97265c01a318"
+  },
+  {
+    "file": "fdc-brand-92.json.gz",
+    "sha256": "91230b617cf0c344366126cead1297cd2d27984eb360f2f4ec9b6a12a72916ae"
+  },
+  {
+    "file": "fdc-brand-93.json.gz",
+    "sha256": "8483caec958787cc071061a41e23f310d46127f25f8a10de570f82529e6ffd06"
+  },
+  {
+    "file": "fdc-brand-94.json.gz",
+    "sha256": "71d3ad88996719c761e57decc0870c7cd3c3bcd7a5be5924fac9e3c8c0ddf018"
+  },
+  {
+    "file": "fdc-brand-95.json.gz",
+    "sha256": "a9fa52a09744a385ecb499cf8fff3bc6af0e9522268246d66181763336145d0d"
+  },
+  {
+    "file": "fdc-brand-96.json.gz",
+    "sha256": "070e65ef3a3fb8e79e219d498bd7643dbfc975747a96218941b43701859ab205"
+  },
+  {
+    "file": "fdc-brand-97.json.gz",
+    "sha256": "26bbbeaab2652aa64b24ca612c1cf39a9256f134e329c770a2a7420cf76988bd"
+  },
+  {
+    "file": "fdc-brand-98.json.gz",
+    "sha256": "efe4ef84382ab7f370b2beb259cd9b8c8b212ccf1fdedfe127a15edb6537fc44"
+  },
+  {
+    "file": "fdc-brand-99.json.gz",
+    "sha256": "87b6910070e71bf1a6fb02feec50122280030861268a3bbcea891faf354afdff"
+  },
+  {
+    "file": "fdc-brand-9a.json.gz",
+    "sha256": "e0e56fcf7d80c9fe2a95d2209202e2acd41c9b92fbc14dc6e1750a9cd5881a81"
+  },
+  {
+    "file": "fdc-brand-9b.json.gz",
+    "sha256": "64b27a79c8fb1bee762269d33b7e81a6a9f7ca2077224042f3b565f36ce85457"
+  },
+  {
+    "file": "fdc-brand-9c.json.gz",
+    "sha256": "70535a9dc553c1da0b3077a9e876b0564d9effac935af868c04012587d8de0f1"
+  },
+  {
+    "file": "fdc-brand-9d.json.gz",
+    "sha256": "8ae30331f07237467c9c14f8b17520eff19ee3796b8c9488c99ccfbe4f33b996"
+  },
+  {
+    "file": "fdc-brand-9e.json.gz",
+    "sha256": "04cd2327b959b22d2a1c5533033815fe2550301a75516d49da93ef9f635c9632"
+  },
+  {
+    "file": "fdc-brand-9f.json.gz",
+    "sha256": "5a0c64eb6e192733e4bf95bdd69b0e8e3877ab6ca9e09043282d2c9b778cd9b9"
+  },
+  {
+    "file": "fdc-brand-a0.json.gz",
+    "sha256": "7c67007197dd45f41ae5cb41c1d10b7365d150bedd324ab317bb27020607595a"
+  },
+  {
+    "file": "fdc-brand-a1.json.gz",
+    "sha256": "3a51e4e8f3e841cca155f39931d0ff4d10579b6081089b0357c8ff2c3808fabb"
+  },
+  {
+    "file": "fdc-brand-a2.json.gz",
+    "sha256": "5c380193ee0efe92c4be25494b10c347bf5dec1c9d8644bf5eb5fbf64e29c528"
+  },
+  {
+    "file": "fdc-brand-a3.json.gz",
+    "sha256": "71699b05fc31d5a19391b51b48f79bef5137e43e8609b3d6507d73b877d7b460"
+  },
+  {
+    "file": "fdc-brand-a4.json.gz",
+    "sha256": "9b435f36d6b1121f5e121061bfff2166a01b8f63bc24cc0d0afad680dae7086f"
+  },
+  {
+    "file": "fdc-brand-a5.json.gz",
+    "sha256": "ed3c51fe94a6fb679bff8bc589ba9427af9955fcdbea10c8249b495434467462"
+  },
+  {
+    "file": "fdc-brand-a6.json.gz",
+    "sha256": "8ae6d5d0a2384a3532a771d7d472cf68ee5462a56515e211bf273882ad1df300"
+  },
+  {
+    "file": "fdc-brand-a7.json.gz",
+    "sha256": "1a94fdebb01b8378abb85cec6554f49202c56dee9d41b0fe978112286f26ff60"
+  },
+  {
+    "file": "fdc-brand-a8.json.gz",
+    "sha256": "703fc721c2ed8ed539757aeb28555edf4bb59345d829bdefff55c2bed92c324a"
+  },
+  {
+    "file": "fdc-brand-a9.json.gz",
+    "sha256": "28b3f3437cb993026bac1c72cdb2f9f5e239792b44a0349149b2b114a190ae4d"
+  },
+  {
+    "file": "fdc-brand-aa.json.gz",
+    "sha256": "8efa0048b6db50b21f96ca8e974122e5d8410bbb36302b2b2c473d0a4cedc12e"
+  },
+  {
+    "file": "fdc-brand-ab.json.gz",
+    "sha256": "ba0e397f7617e46a888e14006584f12e99c05b0794e6d55b66ca0fd8c8229815"
+  },
+  {
+    "file": "fdc-brand-ac.json.gz",
+    "sha256": "4dde42ea91eee8d054eb50eb6bfd98229e35271e0c504b0ae8778d99dc260c1a"
+  },
+  {
+    "file": "fdc-brand-ad.json.gz",
+    "sha256": "e2f9649e3597725a2aad10fbd45ad060cbedc8ebdd538cdf0bea52189a0fe39c"
+  },
+  {
+    "file": "fdc-brand-ae.json.gz",
+    "sha256": "ed0ba9c9a484005b953c73b18e825d117c6198968aa9d68c11131a4784cab533"
+  },
+  {
+    "file": "fdc-brand-af.json.gz",
+    "sha256": "3724df8a7f00a97bb1e2e18a36cd318b2f70fac38d81ea1b4431bd648740198e"
+  },
+  {
+    "file": "fdc-brand-b0.json.gz",
+    "sha256": "7cd9f871106ddcc61ded1ad786fac29dda5ade4fc2a88ec5312ea741022dbdba"
+  },
+  {
+    "file": "fdc-brand-b1.json.gz",
+    "sha256": "11e79ee819536368cc12a223a7c24858648e85337ec06eb2f342c994207aaf35"
+  },
+  {
+    "file": "fdc-brand-b2.json.gz",
+    "sha256": "0ff81c393e1147399174bb1779e8a7e6c298db0b366530129a71b8126ac88258"
+  },
+  {
+    "file": "fdc-brand-b3.json.gz",
+    "sha256": "479727fc5db00653cae9d71fac12850503f4eeb45377c8ae7bc8ca42780837c4"
+  },
+  {
+    "file": "fdc-brand-b4.json.gz",
+    "sha256": "79849c358e18796f09f7b0071fc9fc6d1f2172f5a611ecce8c829391f717b5d0"
+  },
+  {
+    "file": "fdc-brand-b5.json.gz",
+    "sha256": "8e366988e2ec1837eb944f5f50f208a00383488ef1c8f9a2edfd52aede9806f4"
+  },
+  {
+    "file": "fdc-brand-b6.json.gz",
+    "sha256": "0105b9bf81e4b02bd12d7292117871818ba50e32faeae8d6aa6ecf4261c5391c"
+  },
+  {
+    "file": "fdc-brand-b7.json.gz",
+    "sha256": "f3dd58abcd6d19e53570bfc2bd159ffa4493f0b19d7e3d125c9ada1751493c5f"
+  },
+  {
+    "file": "fdc-brand-b8.json.gz",
+    "sha256": "c5a81653e1acca2483a5a1f4c31e3485629e95ded322a3e1ca6b147e8baab076"
+  },
+  {
+    "file": "fdc-brand-b9.json.gz",
+    "sha256": "f26b9ff98ac6b19b4b9e70d1714efe6d3ddb1187d02747b40ce522ce55948ae7"
+  },
+  {
+    "file": "fdc-brand-ba.json.gz",
+    "sha256": "dcc91bebe415ff24099206499102db8005cce1c088b821b5f314dad230f1d204"
+  },
+  {
+    "file": "fdc-brand-bb.json.gz",
+    "sha256": "50279733fc6d696d86d38f4eb5bf380311276f03c1303d05e3ffa46d1b13772e"
+  },
+  {
+    "file": "fdc-brand-bc.json.gz",
+    "sha256": "493adc06e5ba44e06a9e0311a3a57078abfc826e4e0de00c58bd1430ac82075b"
+  },
+  {
+    "file": "fdc-brand-bd.json.gz",
+    "sha256": "f93a4166830cc476a257dea8b28fc6064d52e14c6ef8a063f01946c3f2965c66"
+  },
+  {
+    "file": "fdc-brand-be.json.gz",
+    "sha256": "aa0c881e6e288f37e36959a99c59957efac14fde16cbf920b31aca1efea30658"
+  },
+  {
+    "file": "fdc-brand-bf.json.gz",
+    "sha256": "941405f203d235c61bf830967c6cc9909784f855ac660608a8752f30058fc6fa"
+  },
+  {
+    "file": "fdc-brand-c0.json.gz",
+    "sha256": "f9908ee06664686766b1f7b3d78f70042b818a79404def4cd4cd425713a5a324"
+  },
+  {
+    "file": "fdc-brand-c1.json.gz",
+    "sha256": "256d057ca838f9ae12d61d18637b68b2431bde8bca365f3e9d09e1695a5c4249"
+  },
+  {
+    "file": "fdc-brand-c2.json.gz",
+    "sha256": "ba9dcae9422f1a0b129d55d85951660c058f8776bd1cb0fa737530ddda5ca9a1"
+  },
+  {
+    "file": "fdc-brand-c3.json.gz",
+    "sha256": "2a33543213263917ee50ba2e879bcf99914bdcc0a6a4196e774ee250072384e9"
+  },
+  {
+    "file": "fdc-brand-c4.json.gz",
+    "sha256": "bca70d0974d7daa6250ec2cf7133ff50f49150d1488288e1604e73bea015e8d8"
+  },
+  {
+    "file": "fdc-brand-c5.json.gz",
+    "sha256": "c705e1ff2620f70394312b9f09932ede0a3281822aa42ad938bfc8c8dac07bd4"
+  },
+  {
+    "file": "fdc-brand-c6.json.gz",
+    "sha256": "4b9072b303df125fde78fe9793512835ee8b9b0fa05a498d5ea0fcda51aa618c"
+  },
+  {
+    "file": "fdc-brand-c7.json.gz",
+    "sha256": "e8381761e91c25c4a8154c04c3f07ef991dec7f91b2fdd6c9d8585d553fd00d4"
+  },
+  {
+    "file": "fdc-brand-c8.json.gz",
+    "sha256": "b75e815a9cbb9ccd6eb99fd6e5e23862d2da6dbe13c7083f8d1facbb52f0ae9b"
+  },
+  {
+    "file": "fdc-brand-c9.json.gz",
+    "sha256": "dd21a56ab37ee871739f847e98433b955869221aade916ae4c8377e220d27d63"
+  },
+  {
+    "file": "fdc-brand-ca.json.gz",
+    "sha256": "e437ddc7516b8f4e8b48da811a428e5dc80ab4c3c2bc708ae4ceb88ae4deb521"
+  },
+  {
+    "file": "fdc-brand-cb.json.gz",
+    "sha256": "6e33e89dec211a81b4ccc07573f3ef76693d340200fb64608d142bf12644edc0"
+  },
+  {
+    "file": "fdc-brand-cc.json.gz",
+    "sha256": "f0a1eef5975b7b92008ee5630fb7ffa4e6026c39fcdf454e5d9e1d532dc60b5d"
+  },
+  {
+    "file": "fdc-brand-cd.json.gz",
+    "sha256": "8f0aa9900de31cffe54fc8f8425f0be03aa2ae1cf517f4126180cbd09f2e179a"
+  },
+  {
+    "file": "fdc-brand-ce.json.gz",
+    "sha256": "95faa01806aec0e31775c6b06d52af3f8aedccd28acd531f10cebf9778537c51"
+  },
+  {
+    "file": "fdc-brand-cf.json.gz",
+    "sha256": "194e905563c51bd172ce7c659af2e6ade955bcb9ba22350479de94f5f1cfb336"
+  },
+  {
+    "file": "fdc-brand-d0.json.gz",
+    "sha256": "e2ae188ce235933cb6e542cfd65ebc7e714215ad7743188845438a602977fd2c"
+  },
+  {
+    "file": "fdc-brand-d1.json.gz",
+    "sha256": "d3d15d56ff6c456c468ea39d10bf158dd07bc3a0138ca8c1d09e7ca3916c9dca"
+  },
+  {
+    "file": "fdc-brand-d2.json.gz",
+    "sha256": "dbf79ea7f33d3212592cbacf359c1340ca7ba808ec5354f6cd596d4c4ba06a22"
+  },
+  {
+    "file": "fdc-brand-d3.json.gz",
+    "sha256": "eb48dd45854723b46fc1024a812f409d92c67f23fbbb9a0e084609e021766d3c"
+  },
+  {
+    "file": "fdc-brand-d4.json.gz",
+    "sha256": "4a3bbb8a1ceb0c9957f2db80b0ca2896bf27675467194d3435ac5bfaaf643a14"
+  },
+  {
+    "file": "fdc-brand-d5.json.gz",
+    "sha256": "dd9a8a671880682817ce1250532dc8d9ed59c6c3a6ef90ec138478a06bc73cac"
+  },
+  {
+    "file": "fdc-brand-d6.json.gz",
+    "sha256": "cf1461302ce30dceb53db5edf38254768ebd1be91949ce9ee8579ffd8f9311e1"
+  },
+  {
+    "file": "fdc-brand-d7.json.gz",
+    "sha256": "3ab33b2a4a9a2d7cde9ba75a55a80bca2ea41980ceac6af879879e813ecc0bbe"
+  },
+  {
+    "file": "fdc-brand-d8.json.gz",
+    "sha256": "901ab962d097977c78a59c2a9bcdb54e50631a444015d0e12e74d4463f393d47"
+  },
+  {
+    "file": "fdc-brand-d9.json.gz",
+    "sha256": "6c2af65189d12063135f551d786555c354320ffd50d8f0c807969f5378118776"
+  },
+  {
+    "file": "fdc-brand-da.json.gz",
+    "sha256": "20dab7dd678e3f92e0b3198d43181a5f1c34f9716822c4661756b61e1edf893f"
+  },
+  {
+    "file": "fdc-brand-db.json.gz",
+    "sha256": "e831fedec557c5b2d52a6a65a6b93f06103a904e845c85ba5e03df0a76d78d84"
+  },
+  {
+    "file": "fdc-brand-dc.json.gz",
+    "sha256": "47615760ca6940eecf53c9683babaf88e539dad28eb651c12b6209618c06577c"
+  },
+  {
+    "file": "fdc-brand-dd.json.gz",
+    "sha256": "6ad161bdb5ba76d8b94075a9c2c5ef604c5a699446fe275869f26105ce118734"
+  },
+  {
+    "file": "fdc-brand-de.json.gz",
+    "sha256": "3a45f6bc0048a19b15ac344cfcc551a1828ff888c300b9329892e7366d2b4649"
+  },
+  {
+    "file": "fdc-brand-df.json.gz",
+    "sha256": "2a822bb6b138b01a69071a144934a7e03af63581944a5eca8c1bb6e45ed6975f"
+  },
+  {
+    "file": "fdc-brand-e0.json.gz",
+    "sha256": "30f7d9bcd36f764f63f7765ab7fa5141996d45ab0fd0705e9e52a1b9fa7b4f13"
+  },
+  {
+    "file": "fdc-brand-e1.json.gz",
+    "sha256": "624e2bbd4744650535017e9488bd5d6e851e3098e95016d9c50a6621c3bc04eb"
+  },
+  {
+    "file": "fdc-brand-e2.json.gz",
+    "sha256": "d28cc9a271dd2ad2ef8e439111d11a994ce4cc2d87995aa8263335339246a49c"
+  },
+  {
+    "file": "fdc-brand-e3.json.gz",
+    "sha256": "247071ef9ead24bf96410fdf01091034b379dc7b50b388e7d0b81e5221aff70f"
+  },
+  {
+    "file": "fdc-brand-e4.json.gz",
+    "sha256": "80483a0fb8adb14003285253fcc95e7d58e53a23ebc9c5bace109945a1f5c993"
+  },
+  {
+    "file": "fdc-brand-e5.json.gz",
+    "sha256": "2c2aee760abe97391d230fe02664ea5a1f7fdbe1bd40828c42dd555f164e9316"
+  },
+  {
+    "file": "fdc-brand-e6.json.gz",
+    "sha256": "d43ae00d189633b4f473bbc69fa00d7519f7fb730fc45b13c07cbc6caba4b78a"
+  },
+  {
+    "file": "fdc-brand-e7.json.gz",
+    "sha256": "1dc49abb3e4adf40dea615547571e3ef4623ca2d90700501a79d1e7851123b17"
+  },
+  {
+    "file": "fdc-brand-e8.json.gz",
+    "sha256": "8eb5631d7d72060d7d08f4cdbca9391fb75130c2ba93a7605286c18d3dd132d3"
+  },
+  {
+    "file": "fdc-brand-e9.json.gz",
+    "sha256": "037bd96d089c09df2963b576ccceabc01c294cb58837d67f39c9d7ae8d5fc371"
+  },
+  {
+    "file": "fdc-brand-ea.json.gz",
+    "sha256": "e3c8325e0a03735d00cc0c15818c637c5f9eca8575c7e26776a4c642dc2dc20a"
+  },
+  {
+    "file": "fdc-brand-eb.json.gz",
+    "sha256": "3810d5eaff3ceb8536ce007e7da5c7e5bc6d5b731b7ab7f1db0712d381a79dcb"
+  },
+  {
+    "file": "fdc-brand-ec.json.gz",
+    "sha256": "9cf29f906a2e36cc90ef8370224fcd36af7d27fec9bc960f1a885ad529d47760"
+  },
+  {
+    "file": "fdc-brand-ed.json.gz",
+    "sha256": "145632578f46986055dc334cf13a24df426c35091730f2d871fc1d15d61ed34e"
+  },
+  {
+    "file": "fdc-brand-ee.json.gz",
+    "sha256": "003de54368c68b173603ffb138fcd7b8d4afae08dd17347d976c86fa93c78de8"
+  },
+  {
+    "file": "fdc-brand-ef.json.gz",
+    "sha256": "710f5383fd85c2893fc6b3d0a2984d949970ab3bfee4a0efdd9852e466627984"
+  },
+  {
+    "file": "fdc-brand-f0.json.gz",
+    "sha256": "1de8fcb667ecdaf893f44339ab2c7a3cce115e1162dfddf19b125604cb1a0391"
+  },
+  {
+    "file": "fdc-brand-f1.json.gz",
+    "sha256": "b7217b23792cb9ed7d5406f3d6c41d7762a2654b10961a74d985f86101202ed6"
+  },
+  {
+    "file": "fdc-brand-f2.json.gz",
+    "sha256": "9715f8c3ba84cbc95927af7c42b8a86afd59ead88dcb99ce997d7e33e1a0e4d3"
+  },
+  {
+    "file": "fdc-brand-f3.json.gz",
+    "sha256": "36621f08cfe5baae2e17356b41ac3c32faaa2df539379ca9569e05f005e271f9"
+  },
+  {
+    "file": "fdc-brand-f4.json.gz",
+    "sha256": "639222373e31c3ade13931cc8d0c657bbcee5d47404201a209f78ca3e587049e"
+  },
+  {
+    "file": "fdc-brand-f5.json.gz",
+    "sha256": "d9d0826734773a1a9b7a800d5a3a9f86b53a46e2d754b72622400759c342bb36"
+  },
+  {
+    "file": "fdc-brand-f6.json.gz",
+    "sha256": "ee8fa20255849e380f24c90c3fde574d7eaa736746c34581db2fb6fcce58b7b0"
+  },
+  {
+    "file": "fdc-brand-f7.json.gz",
+    "sha256": "0ad5d829f8cc97cf6831c5b13a9e70ac5e9af21d0f886cf8fc804ecbe6bbc299"
+  },
+  {
+    "file": "fdc-brand-f8.json.gz",
+    "sha256": "cd64b90855b530ef106a294e9ca45bb7f1228d54abda5b062b6a7bc25a619e67"
+  },
+  {
+    "file": "fdc-brand-f9.json.gz",
+    "sha256": "22ac1e0208ecbc3a5b9709a70789b2127ef9cd0db86c07241ed9b25f0f93f088"
+  },
+  {
+    "file": "fdc-brand-fa.json.gz",
+    "sha256": "cbef07761b3e33b315d812508233b21e251d15908f2a3425743141385d9478b8"
+  },
+  {
+    "file": "fdc-brand-fb.json.gz",
+    "sha256": "ba7f1d750a7afe1bc445e814e8e04c94a0ecdde623668b13672f973356a6f3fe"
+  },
+  {
+    "file": "fdc-brand-fc.json.gz",
+    "sha256": "53995752b1e83998e7b19c2d614ddc04a3fdbf2185e04976d9e65ab3dffb861e"
+  },
+  {
+    "file": "fdc-brand-fd.json.gz",
+    "sha256": "345370c447105f7f066ef7b3806530d9ea848ce99f532f8f3abb4de893ec8d10"
+  },
+  {
+    "file": "fdc-brand-fe.json.gz",
+    "sha256": "0f56f3272709ef8b2301a6384c96167e186d29bd089d0230d93d7623b89b0c75"
+  },
+  {
+    "file": "fdc-brand-ff.json.gz",
+    "sha256": "993d311c400b75bb1da45574ca29aee01064ae783db761d73a2801fae7ee782d"
+  },
+  {
     "file": "fdroid-health.json.gz",
     "sha256": "da8ed7d14ea29b58b63819dbcdf6d2ab5db7317627561675239898a49bb98513"
   },
