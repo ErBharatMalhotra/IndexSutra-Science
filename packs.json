@@ -3368,6 +3368,10 @@
     "sha256": "da8ed7d14ea29b58b63819dbcdf6d2ab5db7317627561675239898a49bb98513"
   },
   {
+    "file": "flathub-science.json.gz",
+    "sha256": "c6fad8234a2c58015be2acc8bb9a794e035915f9a6d17345f930d43daf5e76db"
+  },
+  {
     "file": "funder-science-0.json.gz",
     "sha256": "acf8b25c74a50ee3833356003a0a14353f3eeea13a88fd9ba0e0662844af27c9"
   },
