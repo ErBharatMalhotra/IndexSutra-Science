@@ -1,5 +1,261 @@
 [
   {
+    "file": "agrovoc-00.json.gz",
+    "sha256": "a399bb9cbbf5aee7ec1e1f4dd7a384c460837aa2181b902d2e99de1d6efa9b95"
+  },
+  {
+    "file": "agrovoc-01.json.gz",
+    "sha256": "72ee7b752b4826957dd57224f580dc895918d1208d36f9d8dde8429e2af31ca2"
+  },
+  {
+    "file": "agrovoc-02.json.gz",
+    "sha256": "b3588c8f3fb3cd606fd50fda8fdbfbc7d61f66c25d93f2dfeae021e4748eb538"
+  },
+  {
+    "file": "agrovoc-03.json.gz",
+    "sha256": "cf5c8b8f4e255edd7302e51909100f019805e35f7e62aa74652aff1c45295c28"
+  },
+  {
+    "file": "agrovoc-04.json.gz",
+    "sha256": "04863b96d611f3e8a890cbac6f5acec58522731ae75b410af81f6cc19986afa2"
+  },
+  {
+    "file": "agrovoc-05.json.gz",
+    "sha256": "40961d92c1a56b55b779309973ad046e15953c6f53239a6c38a4dd6a4cd45c8f"
+  },
+  {
+    "file": "agrovoc-06.json.gz",
+    "sha256": "aeeb4b3a167ea4b2556af81fc636df28fb84d15c9c0edd440b80d736ade40253"
+  },
+  {
+    "file": "agrovoc-07.json.gz",
+    "sha256": "6ab39a8c7e8f39340858938b0079717c76a80b20761eeee257e919bced143fda"
+  },
+  {
+    "file": "agrovoc-08.json.gz",
+    "sha256": "ff9a461c73f9e56c7f9cff1d61bd05f22c8b8904dd252d6706ce71dd48ce8bca"
+  },
+  {
+    "file": "agrovoc-09.json.gz",
+    "sha256": "24bc73cc423f453ec731ddda3b7e08540d0282a4ac52dada3fd51db7cfe982a3"
+  },
+  {
+    "file": "agrovoc-0a.json.gz",
+    "sha256": "c358e0704fae530e3da8e554c3060a9c109ae6e30889eb5887457c1491b5ab74"
+  },
+  {
+    "file": "agrovoc-0b.json.gz",
+    "sha256": "57f4ffa5d90c6446f5e7b9fcdbe8319a51efeb9efc48ab6441f1a1248c139b8f"
+  },
+  {
+    "file": "agrovoc-0c.json.gz",
+    "sha256": "f00ace36519772370e3d8b61a5a61d6c21024e36c85b0ff35c8a19d282097717"
+  },
+  {
+    "file": "agrovoc-0d.json.gz",
+    "sha256": "28397809eba3e50cce1bc98a7c9bd1f0268b3bad8fdf9b408b3e43177e903198"
+  },
+  {
+    "file": "agrovoc-0e.json.gz",
+    "sha256": "9a5caaf28eb3387d5fd3540f8ec00505a77de9335f7267565b37f09d5ecd2f87"
+  },
+  {
+    "file": "agrovoc-0f.json.gz",
+    "sha256": "117ecfa2216fbef742b9c0e6e0a0b4464e16618532cbe02f6fca63e31edb8c75"
+  },
+  {
+    "file": "agrovoc-10.json.gz",
+    "sha256": "c11141b15ff9c98507c8600e922495d4513d96aaad9562e87c1829be0c2f9da8"
+  },
+  {
+    "file": "agrovoc-11.json.gz",
+    "sha256": "379c8a712317a9df16a85e41088a0855a7e1cd03fbe33c93d0a75f9e1e705bd9"
+  },
+  {
+    "file": "agrovoc-12.json.gz",
+    "sha256": "8412dda4e9a47a8996bb6f93e2788a8ad1df4aeea1ad093e6679a150d6880ae5"
+  },
+  {
+    "file": "agrovoc-13.json.gz",
+    "sha256": "fda94a7c08265f174661d0992dc5505f33e79f2c56f38b4a8c1659df2ec253ab"
+  },
+  {
+    "file": "agrovoc-14.json.gz",
+    "sha256": "2e118fa727e2654eea2d2a11a7a9917ada52ac0ca0be981debe9e5074071078d"
+  },
+  {
+    "file": "agrovoc-15.json.gz",
+    "sha256": "3f2e19c2779fd2ef3a5204ea150c8138f20e6828f0a292f7c51ac61ac81450a5"
+  },
+  {
+    "file": "agrovoc-16.json.gz",
+    "sha256": "cc76bcd2e1d553a84c15901fda9b3985aa66132abf344a6653a78fbc3947e3a2"
+  },
+  {
+    "file": "agrovoc-17.json.gz",
+    "sha256": "30ac46197f009fb33efb6807ddb98807612cdb320ce350347e62d22c54966af8"
+  },
+  {
+    "file": "agrovoc-18.json.gz",
+    "sha256": "76fa89bac8a5572f86623e371e4486e283ec4adfc1d461f6c933d3728ab1b6c9"
+  },
+  {
+    "file": "agrovoc-19.json.gz",
+    "sha256": "bfdb827cb41e6e0eb61600eb8a9f7acadc4b010e01338bc35a6841ad238045d6"
+  },
+  {
+    "file": "agrovoc-1a.json.gz",
+    "sha256": "4a3e86fbf13e75c0cae98c023710d903491afa08a25197a37d7c02a478c9f7a5"
+  },
+  {
+    "file": "agrovoc-1b.json.gz",
+    "sha256": "0789772f9cd17dac7f9cdef16386599052b7a8c46147a339259c343802d83c1f"
+  },
+  {
+    "file": "agrovoc-1c.json.gz",
+    "sha256": "c85cc6551216e46f53f76dd6f292c3082efe3bfed80b811e0b38ca79b8f43375"
+  },
+  {
+    "file": "agrovoc-1d.json.gz",
+    "sha256": "6d931a3bf0720b91a3c8e7c793aeb30a624ac32f618f444043e75469ba2c520c"
+  },
+  {
+    "file": "agrovoc-1e.json.gz",
+    "sha256": "a679e686b066dc6e81f19e6e8cfea83f5b30a303f5b7a23c8d21aa2a1b3e0e97"
+  },
+  {
+    "file": "agrovoc-1f.json.gz",
+    "sha256": "f6eb672e27069165dcef286b0cac681f1a76b17d27e5c128c58c9196aa81665d"
+  },
+  {
+    "file": "agrovoc-20.json.gz",
+    "sha256": "b65541369f2004f6819a5875485ce6b2cfe620bd47905ddea3396b110a275e74"
+  },
+  {
+    "file": "agrovoc-21.json.gz",
+    "sha256": "f417f73980c695e105b69fcfc0395cab78fbee7052ebd5d6aa766d635444b8b6"
+  },
+  {
+    "file": "agrovoc-22.json.gz",
+    "sha256": "ead011ae58f6c4248174f933101612aad2524cf0806945270b4eab5fdd1674ae"
+  },
+  {
+    "file": "agrovoc-23.json.gz",
+    "sha256": "29dd1b93420944371d34869689d9e5a6d7196fa09309259afb80d1b6a10d9f90"
+  },
+  {
+    "file": "agrovoc-24.json.gz",
+    "sha256": "1863f7b5910bc29feba202bc6730298c633342497cd7b26745578b7125335cdd"
+  },
+  {
+    "file": "agrovoc-25.json.gz",
+    "sha256": "67209527cb8378637c769284529dce0d89eb5b529b8ca0e7b12275785b8a4ce6"
+  },
+  {
+    "file": "agrovoc-26.json.gz",
+    "sha256": "935882808eeb1d2d4642a6e950c1372b140bbbb4f0f1dbb94c281a6659f9f0e9"
+  },
+  {
+    "file": "agrovoc-27.json.gz",
+    "sha256": "1b8aa7a58e5e7cd62f748c90de67c0afbb03f12f2d05e97fd7ba68c5dbd2bcfb"
+  },
+  {
+    "file": "agrovoc-28.json.gz",
+    "sha256": "0a04082a7e2714411c084eb47ddbf9c9d9dbb14a78c51e4923702d0a135e7d84"
+  },
+  {
+    "file": "agrovoc-29.json.gz",
+    "sha256": "66926788aa9b32768c8f07a1738e11da05030a222f7f9e085f5de895ff318803"
+  },
+  {
+    "file": "agrovoc-2a.json.gz",
+    "sha256": "1b3133faeb929eb99ed8e2e13138254d565fd030e614fce775b83d022a6a69ae"
+  },
+  {
+    "file": "agrovoc-2b.json.gz",
+    "sha256": "62e49dd68b1df0aa734de26efdb09a78f6d4e4218526a33d74c12da39bfe5bd5"
+  },
+  {
+    "file": "agrovoc-2c.json.gz",
+    "sha256": "f9da52b3269291c4490a888edccb540ac9840a654eac2ac4a632535e05c48187"
+  },
+  {
+    "file": "agrovoc-2d.json.gz",
+    "sha256": "6a9bed7c774b380a95272c5096a88753e6ddb5e48f9a1f3ada09b1e0b8a66b33"
+  },
+  {
+    "file": "agrovoc-2e.json.gz",
+    "sha256": "7b7d581b8a2313209d8172cd44f2d58ba6e8253738e933914461e4985e9d350e"
+  },
+  {
+    "file": "agrovoc-2f.json.gz",
+    "sha256": "da1d5df478894b87c4c2fb9a4e83aaf60304e628c2b1f3e9b8508a8c66732792"
+  },
+  {
+    "file": "agrovoc-30.json.gz",
+    "sha256": "8db129be1a29c811c23bcaf7e56b8f5d98c83ac8c918ab4060b55dd8abe082e4"
+  },
+  {
+    "file": "agrovoc-31.json.gz",
+    "sha256": "e8ce8e71210b0f161a47cf7248400864003d4ba33044cd200cf6e64cd8c0a4d5"
+  },
+  {
+    "file": "agrovoc-32.json.gz",
+    "sha256": "9d6200064c827f2d27172130dab1966a0d70a7085fbdfc9c408bf0e2dec16134"
+  },
+  {
+    "file": "agrovoc-33.json.gz",
+    "sha256": "d6191182ad97f84a352452cc26d610649472ae50df0d2cb7b6b7b215dc7ee865"
+  },
+  {
+    "file": "agrovoc-34.json.gz",
+    "sha256": "064c7f4ed754e84548ffb2403d2b3fc7677f7c24faedb145d756095cda2a9537"
+  },
+  {
+    "file": "agrovoc-35.json.gz",
+    "sha256": "ccff86a442bde5ebf9eb807521baf542fe1315111bb5359f2719685a50313366"
+  },
+  {
+    "file": "agrovoc-36.json.gz",
+    "sha256": "aa8336e404756a185eeeaca34ef371a17062be68be7db4f68b80a08b8b469b1a"
+  },
+  {
+    "file": "agrovoc-37.json.gz",
+    "sha256": "71c297b9a57b0d1b94f6fb88a8ee48ce30a4eedaecaf5a754235554844a03e54"
+  },
+  {
+    "file": "agrovoc-38.json.gz",
+    "sha256": "5dd9177b19d1d54e0c126e988f243c6d433cd2dce14e50b21b3efa1223ea6a78"
+  },
+  {
+    "file": "agrovoc-39.json.gz",
+    "sha256": "d0090df8eb9f41b93d05a41f20cffc45ea2630cab712421e5907dbf4626cc8d9"
+  },
+  {
+    "file": "agrovoc-3a.json.gz",
+    "sha256": "93ca44d6f1803e305a627971d3f3ba9dded27df8552c274984b9264255cf9842"
+  },
+  {
+    "file": "agrovoc-3b.json.gz",
+    "sha256": "2dcda70fcfdb5b8ed71427c730627612e71820d3cee7d8ce2ad2851129de5397"
+  },
+  {
+    "file": "agrovoc-3c.json.gz",
+    "sha256": "c1a73b6e169bfd521d744654dbddcfe3bf39f1f4433a5bab651d467a09bbceda"
+  },
+  {
+    "file": "agrovoc-3d.json.gz",
+    "sha256": "35aa302be15ff9c7264e85c4a86251851600af918e145325035387c9cabb4ad7"
+  },
+  {
+    "file": "agrovoc-3e.json.gz",
+    "sha256": "b21156a0830066c8cf1d727bc7a82755953768a1518fad093b99c7c6aa102602"
+  },
+  {
+    "file": "agrovoc-3f.json.gz",
+    "sha256": "32b3a09b2baa324db8650b3707e294a94b2af2973d62a72292abe3682458613a"
+  },
+  {
     "file": "brew-engineering.json.gz",
     "sha256": "baaeb1d39731b8a56a2043fa476cf839daaa1f75c5da20dcba6cb2ec13afee46"
   },
