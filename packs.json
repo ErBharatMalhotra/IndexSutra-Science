@@ -2621,19 +2621,19 @@
   },
   {
     "file": "usgs-reports-agriculture.json.gz",
-    "sha256": "e8ed7d0cc7920f8bb01ddbfba2ea556ad63a1571ddcb22871256dcbb59a05c4a"
+    "sha256": "68c4e625a0eeac190c8d1f2ad02ca7eccc863aaea9724b47314c96c9582ee1a1"
   },
   {
     "file": "usgs-reports-energy.json.gz",
-    "sha256": "f5f2b97af1db754fe74a127dd288cae11c81b9cea3cd9ff4ba57264bd17b9317"
+    "sha256": "91ff50bd24160d50070c2fa88298cbaec77eecafbf44fd50cde5a8905d987c6f"
   },
   {
     "file": "usgs-reports-environment.json.gz",
-    "sha256": "bb4eba27ca2317b0e5ea39781ee4de014b822ca5e2ac0faa942ad4ea686c69b6"
+    "sha256": "a631c5f3f9f4e487cf17e17df99e85e62a1cfb8537e7826305d4707aad2f18d5"
   },
   {
     "file": "usgs-reports-geology.json.gz",
-    "sha256": "628f770e6bf9c43a5c354d8000123dab08f87f614d9a1eb62799a1af2f95d669"
+    "sha256": "11781b6a150c8a2c9d1ad4f268b96cb277fc11d7a2e711110892d48145106aab"
   },
   {
     "file": "wbcat-agriculture.json.gz",
