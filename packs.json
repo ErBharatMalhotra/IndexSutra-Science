@@ -3692,8 +3692,24 @@
     "sha256": "d64eb49fc315a55d0e4d2fb8f7cb9a72152a00ad069e039c6c5bef35271eed05"
   },
   {
+    "file": "openstax-astronomy.json.gz",
+    "sha256": "7f42cd2d02ddbaf142b0235e1545bcee2eb4a88b84cea9e7d52fe60cf26b1d3e"
+  },
+  {
+    "file": "openstax-biology.json.gz",
+    "sha256": "b41a0f4cfc9c429c2743448f49af391a94664f15febe5f8d08f7b7c5a1b5daef"
+  },
+  {
+    "file": "openstax-engineering.json.gz",
+    "sha256": "e7b8df19d8361320a45b6057b2cd1073b26a7cfd9b8b8843ae362bcb41e1e844"
+  },
+  {
+    "file": "openstax-health.json.gz",
+    "sha256": "440b74e808f0ed53ceb91b965da49a64ed0a4cb8a9422ba3574b991ef99b2425"
+  },
+  {
     "file": "openstax-science.json.gz",
-    "sha256": "8c269a8fcf26df2687bfabece1faf152493696c606827e3962e42eacfd38268a"
+    "sha256": "d5266c583d518725ffa881171640d0947708a2bce787139040043918c4703990"
   },
   {
     "file": "ror-health.json.gz",
