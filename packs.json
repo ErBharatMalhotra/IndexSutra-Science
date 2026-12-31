@@ -3692,6 +3692,10 @@
     "sha256": "d64eb49fc315a55d0e4d2fb8f7cb9a72152a00ad069e039c6c5bef35271eed05"
   },
   {
+    "file": "openstax-science.json.gz",
+    "sha256": "8c269a8fcf26df2687bfabece1faf152493696c606827e3962e42eacfd38268a"
+  },
+  {
     "file": "ror-health.json.gz",
     "sha256": "e59d92ee19596941e029cdf6b100580dcf02d568d8c7b18d29ef38f8d18e801c"
   },
