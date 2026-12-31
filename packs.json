@@ -4597,23 +4597,23 @@
   },
   {
     "file": "wordpress-plugins-health-0.json.gz",
-    "sha256": "714bae5e4c841ddcc3280089d9f2b4ba186584a951603a20568db6bc5b6180ff"
+    "sha256": "5370b9b5bee3ac7df7a614c721573824ebb4d0be9fbc54c8fa5d68b97acdfd0a"
   },
   {
     "file": "wordpress-plugins-health-1.json.gz",
-    "sha256": "f341d3fc314fb29de3a367cedad716b8e1f4cbccdc241b1c27fbc5feac4c7cee"
+    "sha256": "feef2ca81d3c950134c29eb01533b1bed14a6e642b9e94be7bf776398030ab52"
   },
   {
     "file": "wordpress-plugins-health-2.json.gz",
-    "sha256": "65e83d1cde6029a0849215e6e37d290ed48a14b46be9ad280ec7833b6185ba3f"
+    "sha256": "5d65a54c3b0a32d101a36ebf8e3da51088f1763970c035def0a158ea65b14f60"
   },
   {
     "file": "wordpress-plugins-health-3.json.gz",
-    "sha256": "10a625938c1a17337c20c9f65552a8228576c673bea67f643d1e5100679250fb"
+    "sha256": "f155ce80c25e0d38410742f3935af1bacc8599c0e66d58b7078d36d24512ec1a"
   },
   {
     "file": "wordpress-plugins-health-4.json.gz",
-    "sha256": "0a3dbd9427f94679f68be599543301c46ac21d386790f75eaa7187e1eb7c6c46"
+    "sha256": "fbc3af0b8e8b655f0ab55a48f7a23dde28a9cd1ca12d1db83c49cbebcf831ab1"
   },
   {
     "file": "wordpress-plugins-health-5.json.gz",
@@ -4621,23 +4621,23 @@
   },
   {
     "file": "wordpress-plugins-health-6.json.gz",
-    "sha256": "2741139a77df64740034bae5d913000cb208f447f3b8dedc3466d54728042497"
+    "sha256": "d4b2c17dfb117239e266b7ab41926d27e639ab5aa4a9aa7499db8aae67dee843"
   },
   {
     "file": "wordpress-plugins-health-7.json.gz",
-    "sha256": "583351248d452d0013f55bfec9906fc32ceb802bacd0fd279ddd2a2021567331"
+    "sha256": "5387d317ab7a05e7e3e89305a82c4db47608f4642fa63977a369d2367a4ca0bf"
   },
   {
     "file": "wordpress-plugins-health-8.json.gz",
-    "sha256": "5c446a7b940e079bf79fc4b15c6ec6e5ab2a447a4056e004aa9efdf89c57d475"
+    "sha256": "e63ddef61aa3d32bf3eed5cb53cff36bba2e78e95e89c094735e177340667d0d"
   },
   {
     "file": "wordpress-plugins-health-9.json.gz",
-    "sha256": "d1079bd8676aa4380a4a94f52ee7d49767a1450b250cac091b717dcba04b1602"
+    "sha256": "456638bcb7ea52e8a3fc38a8869828897e17b5c19a0ee7cf16309b5671e79856"
   },
   {
     "file": "wordpress-plugins-health-a.json.gz",
-    "sha256": "c20581adf3c28bcdc47cc1056a480b1930dd7d55f24d9aa505edeeb5bdddee3f"
+    "sha256": "7a2721362be61a615f69855ba5e1f987bbe56948c3f58d90cce0eab959bcb92d"
   },
   {
     "file": "wordpress-plugins-health-b.json.gz",
@@ -4645,7 +4645,7 @@
   },
   {
     "file": "wordpress-plugins-health-c.json.gz",
-    "sha256": "d83ef3bd5a5076204f3bd6ab46fc3b92433a3948a242ba2602dad65988e11ae7"
+    "sha256": "35f6fe133e995cda723e278a440f4965ccbe7571a5547ba3d01c4c4dfec20c53"
   },
   {
     "file": "wordpress-plugins-health-d.json.gz",
@@ -4653,10 +4653,10 @@
   },
   {
     "file": "wordpress-plugins-health-e.json.gz",
-    "sha256": "e9221c457df230427449802d5b106d73404fa72b22d7f5bc09a631b51ae207f3"
+    "sha256": "528d836ed2e43ebbc1a3b0e695c57bfe755013843bcf869d3ef35f1bfa2102b0"
   },
   {
     "file": "wordpress-plugins-health-f.json.gz",
-    "sha256": "70dcb1a66afd18877fa4b3b342ccf845e52435ce33dd0e985af1dbe66a62003d"
+    "sha256": "fc401670ab3156dc6604f277ca32dd208c5c9a53e89bfca153a00d8791f81f0a"
   }
 ]
