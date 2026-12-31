@@ -3520,6 +3520,26 @@
     "sha256": "200e168d32b2907b09fbcb41288096ee0c31debfc00be79dcb08a3ad3a409cd8"
   },
   {
+    "file": "mit-ocw-biology.json.gz",
+    "sha256": "2565301bf952ef71c213ae2d00b8fdeb474e1e778deb1f38a272410f85167dd8"
+  },
+  {
+    "file": "mit-ocw-energy.json.gz",
+    "sha256": "dc9375f7ae99cc384a460efffe17a34f3dc0020b7e5060a5fde9550309810a23"
+  },
+  {
+    "file": "mit-ocw-engineering.json.gz",
+    "sha256": "c3086ab7f5bac1c3f282c1b608b5bb40e33c5e083e5bf58c1b4df1bb6b0205ae"
+  },
+  {
+    "file": "mit-ocw-geology.json.gz",
+    "sha256": "642e65e096e8ae015f0f2d2c9b7e2b341fd1a5d743a51a10007e288363744a43"
+  },
+  {
+    "file": "mit-ocw-science.json.gz",
+    "sha256": "7bc3dc5c2bd365fd94fad9460928d9aaa184315bcef22272b57096758dd87ff9"
+  },
+  {
     "file": "npm-engineering.json.gz",
     "sha256": "3439cafdf1b357fd19c6b7799abd8e64432a7988fe5517a628a53ba034c19c8f"
   },
