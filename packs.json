@@ -3716,6 +3716,22 @@
     "sha256": "031ecd2aeb8098dabe77080809af6f36f0ac88aeb8ad4cf9b555a58071296113"
   },
   {
+    "file": "smithsonian-nmnhbirds-04.json.gz",
+    "sha256": "04c5fd6bce5b0d02672c88c2d0b499b2123e8dd8e1a99ea6b5caf943ebc71f7f"
+  },
+  {
+    "file": "smithsonian-nmnhbirds-05.json.gz",
+    "sha256": "c9a0d0a36d538f5ae89801d83b7bf34c90dbc9793e8379ed6f2f3e043b080608"
+  },
+  {
+    "file": "smithsonian-nmnhbirds-06.json.gz",
+    "sha256": "5dc2834cac49907b7f4b52135f342c54664d6a4fc1525b00ee17a9e22b75ffa1"
+  },
+  {
+    "file": "smithsonian-nmnhbirds-07.json.gz",
+    "sha256": "6aec13183b7346a6809abc221c339f62af0a35aaa32b83a54a05b0c4128cfd8e"
+  },
+  {
     "file": "smithsonian-nmnhbotany-00.json.gz",
     "sha256": "edcb6bc35e442f9655bd65400e2ae01d1bb2c5223f6e3314703fae7cee56b55f"
   },
@@ -3730,6 +3746,22 @@
   {
     "file": "smithsonian-nmnhbotany-03.json.gz",
     "sha256": "aa1a4bb0efdbd5e592a733db2a4c7346b700b3a64a63fe93943518d9c791a2f4"
+  },
+  {
+    "file": "smithsonian-nmnhbotany-04.json.gz",
+    "sha256": "bee5c71c89ba6e9736fb84f0678241b1ec1268c5515105d914d1248b7f825c5f"
+  },
+  {
+    "file": "smithsonian-nmnhbotany-05.json.gz",
+    "sha256": "3716f14d316c8d5f7fcdd2999ea1304c5479a5117fd5ec751ca993b28148eb39"
+  },
+  {
+    "file": "smithsonian-nmnhbotany-06.json.gz",
+    "sha256": "7b8209026fbb8796ac766070a2d12245ec1767f3d94508ec8c96e2759be5583e"
+  },
+  {
+    "file": "smithsonian-nmnhbotany-07.json.gz",
+    "sha256": "fab18547d14fdee443ec042266598d461f55d7bc3d3f2d3a2f2c9200c8610d33"
   },
   {
     "file": "smithsonian-nmnhminsci-00.json.gz",
@@ -3748,6 +3780,22 @@
     "sha256": "355cc8536b1037eaec03ba20266699dd7994be4a6201fdf202c732a47fae2391"
   },
   {
+    "file": "smithsonian-nmnhminsci-04.json.gz",
+    "sha256": "9e4509bfb753beb2cdb03f33398187d9bd91ece13ed93b63603d20b76cde0da2"
+  },
+  {
+    "file": "smithsonian-nmnhminsci-05.json.gz",
+    "sha256": "cc5a576e0cc1d4be16039696cbcd6bfb7901e292d6bd180f323fb342a7e61a7f"
+  },
+  {
+    "file": "smithsonian-nmnhminsci-06.json.gz",
+    "sha256": "98ed125d93e44d207a40e98061fb2e156156c7cfa31390e9f81665cb7218d609"
+  },
+  {
+    "file": "smithsonian-nmnhminsci-07.json.gz",
+    "sha256": "4a78870e2a780680b78db83e3320798f134e0fbef094a0929c2c022c7520acab"
+  },
+  {
     "file": "smithsonian-nmnhpaleo-00.json.gz",
     "sha256": "e17ea9de95adc58cda03e0a5cc3115156b3961436d7e6cdbc6339def317c9cf3"
   },
@@ -3762,6 +3810,22 @@
   {
     "file": "smithsonian-nmnhpaleo-03.json.gz",
     "sha256": "827825f22a826a30b893dca448808a6a61f90954fcab4d9f5b605386d6f38525"
+  },
+  {
+    "file": "smithsonian-nmnhpaleo-04.json.gz",
+    "sha256": "6046abc414d99b38f20b90c4656a4d59fd599012ba0d2df707326cac0badc97a"
+  },
+  {
+    "file": "smithsonian-nmnhpaleo-05.json.gz",
+    "sha256": "6642ab1ecbe56f2c58e6fd4d99c86ddc090b8b0e95740594d888178386d104f7"
+  },
+  {
+    "file": "smithsonian-nmnhpaleo-06.json.gz",
+    "sha256": "2e98d9540ee5cec178b76a4603eea0692173eb0971f24f65f63b7d543109c8a7"
+  },
+  {
+    "file": "smithsonian-nmnhpaleo-07.json.gz",
+    "sha256": "c61067778c91d6d2f6fa515b35eb776ec718683f96ae974d71e76453350052a0"
   },
   {
     "file": "socrata-agriculture.json.gz",
