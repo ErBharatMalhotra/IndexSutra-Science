@@ -3437,27 +3437,27 @@
   },
   {
     "file": "ha-integrations-agriculture.json.gz",
-    "sha256": "4c524432dd22c9ffb9a775808118e7b2ba1ca0a4aabae8a1baecf4bc31a8acb2"
+    "sha256": "979c53377215b6ed391fd1bc0cb67e218d69da0b96fe00930afa079b3356419c"
   },
   {
     "file": "ha-integrations-biology.json.gz",
-    "sha256": "8045b7092be92bd62b700192b25a8c5cc58447cde7660efb0f406cfd8e38be6a"
+    "sha256": "968db286a4694af6c31a4dbd59257f26fe71252ce1dab8bc895d212b565d24cb"
   },
   {
     "file": "ha-integrations-energy.json.gz",
-    "sha256": "bf44f905b3819e027fcb5df9b691a88694462736b8e298429f0b89a39893e440"
+    "sha256": "8a85df9a4aef752e34dc3e09d138a059525fd4a8b763c52bfe9c6b38375c133b"
   },
   {
     "file": "ha-integrations-engineering.json.gz",
-    "sha256": "4185b84a5430887d4e71ffb9d6917bf12158540e8f79dd524eb812208f7cb416"
+    "sha256": "1d62e8d554fbdc4fa01814351a8fe91b857ab5d99be85ac73be8a5b244b23539"
   },
   {
     "file": "ha-integrations-environment.json.gz",
-    "sha256": "d3298175380f00c3f7665027dffa52cec06da049406d726b4b13140342c45318"
+    "sha256": "cf73d250839eb1bce57d75728cc87b8b3e10bbf4f0ac2cf6298144c0296065e6"
   },
   {
     "file": "ha-integrations-health.json.gz",
-    "sha256": "df914b492b4e5befabf5cbb9dd7cdc008209ebc56c62e96ed9ea4effdc15b726"
+    "sha256": "ea5d52bcdb1144ba96bcd1c6becbf64374d0b6a43f58a4354ca4ccad6db68a3f"
   },
   {
     "file": "ietf-rfc-engineering.json.gz",
