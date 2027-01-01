@@ -2340,6 +2340,34 @@
     "sha256": "3394c53b42e37fa8d15d08161c0150fd78d04de1184288b28866c1e46f9e5fb6"
   },
   {
+    "file": "epmc-agriculture.json.gz",
+    "sha256": "4fda8d1276ddf488aa18d5b450535a8229919e5c50fa794da86b92d8a76d330f"
+  },
+  {
+    "file": "epmc-biology.json.gz",
+    "sha256": "e50f43fc3aa1d3d0c4d2e35909669cc9fcff6eca667c0cd260b9e2cd2b661b65"
+  },
+  {
+    "file": "epmc-engineering.json.gz",
+    "sha256": "e5898269b67ee656c8ebafc03ee9e11dcfeab6373553a87f17a43579d33f9ea2"
+  },
+  {
+    "file": "epmc-environment.json.gz",
+    "sha256": "6b5b7734d80b4bd701e123645aa513b1cb67654ec4e035d03b03c1cb6a513e7a"
+  },
+  {
+    "file": "epmc-food.json.gz",
+    "sha256": "98d4dbf81e83c0395d71fce73e38984912f5f7a5cdd459eae5dd8001c9f42198"
+  },
+  {
+    "file": "epmc-health.json.gz",
+    "sha256": "e389950cc3d2198f4079530738f0985198eec38022a549e7330a8b9c528902f8"
+  },
+  {
+    "file": "epmc-science.json.gz",
+    "sha256": "15c900cb448d493dde29a5efbdbd91cbfa59315d40a5c16ea06d5c9e1be3afbd"
+  },
+  {
     "file": "fdc-brand-00.json.gz",
     "sha256": "ab5996c2d1384ad010684cb06ee40492a922e24358b369c28c1f293f9c4791e4"
   },
