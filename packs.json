@@ -3732,6 +3732,10 @@
     "sha256": "d5266c583d518725ffa881171640d0947708a2bce787139040043918c4703990"
   },
   {
+    "file": "planetary-names.json.gz",
+    "sha256": "f63676138edb15b72193375f5027ec0a1b5322e73a7a457905f50e58992d7838"
+  },
+  {
     "file": "ror-health.json.gz",
     "sha256": "e59d92ee19596941e029cdf6b100580dcf02d568d8c7b18d29ef38f8d18e801c"
   },
