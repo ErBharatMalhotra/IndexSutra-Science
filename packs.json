@@ -3569,27 +3569,27 @@
   },
   {
     "file": "naics-agriculture.json.gz",
-    "sha256": "e08ba3d6fe851719275eb1b5fff10525e708852a5c100750ae786303cacd1dea"
+    "sha256": "85272461021ee887fab7430a3856abc9bce075ace3c01a2a6d1450a4da4ce0c8"
   },
   {
     "file": "naics-engineering.json.gz",
-    "sha256": "23f7751d7c1b1953861aa050b511e3e0bd6569389764978b2ad5020c6ba5fed5"
+    "sha256": "bd8100a23bb057f933961fbd7a8d92909c6b95417205abf3fff41b324789cb88"
   },
   {
     "file": "naics-food.json.gz",
-    "sha256": "9e1d793b7de3f0bfac927dc05e286bbe31d00a7aad1652d8589b93256d6d7606"
+    "sha256": "702ca5231e8439ba5df545201861516332a0231cf523f6cf1ffcd30dce4ece71"
   },
   {
     "file": "naics-geology.json.gz",
-    "sha256": "21599196870be3ce75154920dfd82daa1f2ac008a19617c6eda4c24803ba1813"
+    "sha256": "4cf6c15455f22bff6b68d0134caf769e894c3aa910d2cd49546ff4fab597d0f9"
   },
   {
     "file": "naics-health.json.gz",
-    "sha256": "d603a7631a68eccfcd465c85845267b21bcb4228dcdd9440066a8d6a6580f383"
+    "sha256": "427affff752bf1e6bbf71b3d5a078310e4084cc6582d1604844df49d11994eb4"
   },
   {
     "file": "naics-science.json.gz",
-    "sha256": "8c7f85b5820202176c683434118447da834d093000812e90b580fcc2b15ed527"
+    "sha256": "332925519f9e89808a45d949ff93ce1e36bc56db249c6d239860049d617bc7f4"
   },
   {
     "file": "npm-engineering.json.gz",
