@@ -3700,6 +3700,30 @@
     "sha256": "5df0c66f747eaa8f8e937328f70aef92fca0c29ecc0cece4ed4905c7e604e65e"
   },
   {
+    "file": "onet-agriculture.json.gz",
+    "sha256": "d072a2f2fbd69bf0f99f3643567d6038d97a6b3a38b205342f6a4ae1af6a9574"
+  },
+  {
+    "file": "onet-engineering.json.gz",
+    "sha256": "6f45ff35b907cdfbe162de3b7e2b976c57543ee5633105e7527ec79a36e9c71e"
+  },
+  {
+    "file": "onet-environment.json.gz",
+    "sha256": "028e229b24c8baaf136ae366d8b863f002f29097dfadfa08715d324fbe544f0d"
+  },
+  {
+    "file": "onet-food.json.gz",
+    "sha256": "7d7ee49d596718e42ff456471e190d1af9f3dac4472a00e12a78bac0ed8c340a"
+  },
+  {
+    "file": "onet-health.json.gz",
+    "sha256": "a5552a75e392d06405dd63327baa4c3849c7684804876f955f4e0d6bbc070000"
+  },
+  {
+    "file": "onet-science.json.gz",
+    "sha256": "0b8f8d2e9b808b80ddca3b4d2a3fabb5d8f1495390ac8b3b8e095f6e249deadc"
+  },
+  {
     "file": "openalex-agriculture.json.gz",
     "sha256": "168c605dd8e27710a7db60e64d6b184ea1f3be269bc18f9fec14fe76b59713aa"
   },
